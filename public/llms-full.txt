@@ -196,6 +196,40 @@ Si el ESTA caduca durante el viaje: no pasa nada. Lo que cuenta es la fecha de e
 
 ---
 
+### ESTA para menores de edad: cómo solicitarlo para tu hijo
+URL: https://estausa.es/blog/esta-para-menores-de-edad
+Fecha: 2026-08-17
+
+Todos los menores necesitan ESTA para entrar en EE.UU., sin excepción y sin importar la edad. Un bebé necesita ESTA exactamente igual que un adulto.
+
+El menor necesita su propio pasaporte biométrico en vigor (no puede aparecer anotado en el de los padres). Los padres o tutores rellenan el formulario en nombre del menor sin necesidad de autorización notarial. Coste: $21 USD (igual que adultos). Sin reducción por edad.
+
+Para menores no acompañados (UM): el ESTA es idéntico, lo que cambia son los servicios de la aerolínea. Llevar siempre carta de autorización de los padres con datos del adulto receptor en EE.UU.
+
+Documentación recomendada por situación: solo pasaporte + ESTA si viajan con ambos padres; carta del padre/madre ausente si viaja con uno solo; carta de autorización completa si viaja con abuelos u otros familiares o solo.
+
+Validez del ESTA del menor: 2 años o hasta caducidad del pasaporte. Como los pasaportes de menores en España tienen validez reducida (2 años para menores de 5, 5 años para 5-14), frecuentemente el ESTA expira antes que el del adulto. Al renovar el pasaporte hay que solicitar nuevo ESTA.
+
+---
+
+### ESTA y doble nacionalidad: qué pasa si tienes dos pasaportes
+URL: https://estausa.es/blog/esta-doble-nacionalidad
+Fecha: 2026-08-17
+
+Si tienes doble nacionalidad española y de ciertos países restringidos, no puedes usar el ESTA. Tampoco si has viajado a esos países en las fechas indicadas, aunque tu única nacionalidad sea la española.
+
+Países que activan la restricción por doble nacionalidad: Cuba (desde el 12 de enero de 2021), Irán, Irak, Corea del Norte, Libia, Somalia, Sudán, Siria, Yemen.
+
+La restricción también aplica si has viajado a esos países: Cuba desde el 1 de enero de 2021; el resto desde el 1 de marzo de 2011.
+
+No es posible eludir la restricción eligiendo qué pasaporte presentar: el CBP cruza bases de datos que pueden detectar la doble ciudadanía y el historial de viajes.
+
+Excepción: doble nacionalidad española y americana. Los ciudadanos americanos entran con pasaporte americano y no necesitan ESTA.
+
+Alternativa cuando el ESTA no está disponible: solicitar visado B1/B2 en la Embajada de EE.UU. en Madrid. Tasa: $185 USD (no reembolsable). Permite estancias de hasta 6 meses por entrada.
+
+---
+
 ## Datos de contacto y empresa
 
 Empresa: Gourmety Viajes S.L.
