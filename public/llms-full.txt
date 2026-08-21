@@ -230,6 +230,28 @@ Alternativa cuando el ESTA no está disponible: solicitar visado B1/B2 en la Emb
 
 ---
 
+### Visa B-2 Estados Unidos: qué es, cuánto cuesta y cómo solicitarla desde España
+URL: https://estausa.es/blog/visa-b2-estados-unidos
+Fecha: 2026-08-21
+
+La visa B-2 es la visa de turismo de EE.UU. La mayoría de españoles no la necesitan (usan el ESTA), pero es imprescindible para quienes no pueden acceder al ESTA.
+
+Quién necesita la visa B-2: ciudadanos con pasaporte de país no VWP (Marruecos, Colombia, Ecuador, etc.) aunque residan en España; quienes tuvieron el ESTA denegado; quienes quieren quedarse más de 90 días; quienes viajaron a Cuba desde el 12 de enero de 2021 (incluyendo doble nacionales españoles-cubanos); quienes tienen antecedentes penales o viajaron a países restringidos.
+
+Coste: tasa MRV aproximadamente 185 USD, no reembolsable aunque se deniegue. Coste total desde España entre 200 y 300 euros incluyendo foto y desplazamiento a la embajada. La validez, si se aprueba, puede ser 1, 5 o 10 años con entradas múltiples a criterio del consulado.
+
+Proceso desde España: 1) Rellenar DS-160 en ceac.state.gov. 2) Crear perfil en el portal GSS (ais.usvisa-info.com/es-es/niv/). 3) Pagar la tasa MRV online. 4) Reservar cita en la Embajada de Madrid o el Consulado de Barcelona. 5) Acudir a la entrevista (5-15 minutos). 6) Esperar resolución y recogida del pasaporte (3-5 días laborables si se aprueba).
+
+Documentación para la entrevista: pasaporte válido (+6 meses de validez), número de confirmación DS-160, foto, justificante de pago, vínculos con España (contrato laboral, nóminas, escrituras o contrato de alquiler, empadronamiento), extractos bancarios de los últimos 3 meses, reservas de vuelo y alojamiento si están confirmadas. En visita médica: carta del centro hospitalario en EE.UU.
+
+Qué preguntan en la entrevista: motivo del viaje, duración prevista, alojamiento, vínculos familiares en EE.UU., situación laboral en España, cómo financia el viaje.
+
+Duración de la estancia: la visa B-2 no fija la duración. El agente de la CBP en frontera lo decide y queda en el I-94 electrónico (habitualmente hasta 6 meses). Sobrepasar la fecha del I-94 sin prórroga (formulario I-539) tiene consecuencias graves.
+
+Si la deniegan: no es definitiva. Se puede volver a solicitar cuando cambie la situación. La denegación más común es por sección 214(b), insuficientes vínculos con España.
+
+---
+
 ## Datos de contacto y empresa
 
 Empresa: Gourmety Viajes S.L.
