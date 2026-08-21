@@ -14,6 +14,17 @@ const VWP_COUNTRIES: [string, string][] = [
   ['AU','Australia'],['NZ','Nueva Zelanda'],['SG','Singapur'],['BN','Brunéi'],['CL','Chile'],['TW','Taiwán'],
 ]
 
+const EMPLOYER_COUNTRIES: [string, string][] = [
+  ...VWP_COUNTRIES,
+  ['US','Estados Unidos (EE.UU.)'],['CA','Canadá'],['MX','México'],['BR','Brasil'],
+  ['AR','Argentina'],['CO','Colombia'],['MA','Marruecos'],['CN','China'],['IN','India'],
+].sort((a, b) => a[1].localeCompare(b[1], 'es'))
+
+const SOCIAL_PLATFORMS: [string, string][] = [
+  ['twitter','Twitter / X'],['facebook','Facebook'],['instagram','Instagram'],
+  ['linkedin','LinkedIn'],['youtube','YouTube'],['tiktok','TikTok'],['other','Otra plataforma'],
+]
+
 export default function EstaForm() {
   const [step, setStep] = useState(1)
   const [qty, setQty] = useState(1)
@@ -41,7 +52,7 @@ export default function EstaForm() {
     }
   }
 
-  const steps = ['Datos personales', 'Pasaporte', 'Viaje', 'Elegibilidad', 'Confirmación']
+  const steps = ['Datos personales', 'Pasaporte', 'Más información', 'Viaje', 'Elegibilidad', 'Confirmación']
 
   return (
     <div className="max-w-[1160px] mx-auto px-6 py-10 grid grid-cols-1 lg:grid-cols-[1fr_360px] gap-8 items-start">
@@ -70,14 +81,15 @@ export default function EstaForm() {
         <div className="bg-white border border-gray-200 rounded-2xl p-8">
           {step === 1 && <Step1 onNext={() => setStep(2)} />}
           {step === 2 && <Step2 qty={qty} onBack={() => setStep(1)} onNext={() => setStep(3)} />}
-          {step === 3 && <Step3 qty={qty} onBack={() => setStep(2)} onNext={() => setStep(4)} />}
-          {step === 4 && <Step4 onBack={() => setStep(3)} onNext={() => setStep(5)} />}
-          {step === 5 && (
-            <Step5
+          {step === 3 && <Step3 onBack={() => setStep(2)} onNext={() => setStep(4)} />}
+          {step === 4 && <Step4 qty={qty} onBack={() => setStep(3)} onNext={() => setStep(5)} />}
+          {step === 5 && <Step5 onBack={() => setStep(4)} onNext={() => setStep(6)} />}
+          {step === 6 && (
+            <Step6
               plan={plan}
               qty={qty}
               loading={loading}
-              onBack={() => setStep(4)}
+              onBack={() => setStep(5)}
               onPay={handleCheckout}
             />
           )}
@@ -89,7 +101,6 @@ export default function EstaForm() {
         <div className="bg-white border border-gray-200 rounded-2xl p-6 shadow-sm">
           <h2 className="font-[Martel_Sans] font-bold text-[1.8rem] text-[#07334d] mb-5">Resumen del pedido</h2>
 
-          {/* Plan */}
           <div className="flex justify-between items-center p-3.5 rounded-xl border-2 border-[#006b63] bg-[#006b63]/5 mb-5">
             <div>
               <div className="font-bold text-[1.35rem] text-[#07334d]">{plan.name}</div>
@@ -98,7 +109,6 @@ export default function EstaForm() {
             <div className="font-[Martel_Sans] font-black text-[1.6rem] text-[#006b63]">{plan.total}€</div>
           </div>
 
-          {/* Qty selector */}
           <div className="flex items-center justify-between mb-5 py-3 border-t border-gray-100">
             <span className="font-semibold text-[1.4rem] text-gray-700">Viajeros</span>
             <div className="flex items-center gap-3">
@@ -108,7 +118,6 @@ export default function EstaForm() {
             </div>
           </div>
 
-          {/* Price breakdown */}
           <div className="border-t border-gray-100 pt-4 space-y-2.5">
             <div className="flex justify-between text-[1.4rem] text-gray-600">
               <span>Tasa CBP</span><span>37€ × {qty}</span>
@@ -121,7 +130,6 @@ export default function EstaForm() {
             </div>
           </div>
 
-          {/* Trust */}
           <ul className="mt-5 space-y-2 border-t border-gray-100 pt-4">
             {['Pago 100% seguro SSL', 'Revisión humana incluida', 'Soporte en español', 'Respuesta en horario ampliado'].map(t => (
               <li key={t} className="flex items-center gap-2 text-[1.35rem] text-gray-600">
@@ -135,12 +143,15 @@ export default function EstaForm() {
   )
 }
 
-/* ── Step components ─────────────────────────────────────── */
+/* ── Shared components ──────────────────────────────────────── */
 
 function FieldGroup({ children }: { children: React.ReactNode }) {
   return <div className="grid grid-cols-1 md:grid-cols-2 gap-5">{children}</div>
 }
-function Field({ label, id, type = 'text', placeholder, required, full }: { label: string; id: string; type?: string; placeholder?: string; required?: boolean; full?: boolean }) {
+
+function Field({ label, id, type = 'text', placeholder, required, full }: {
+  label: string; id: string; type?: string; placeholder?: string; required?: boolean; full?: boolean
+}) {
   return (
     <div className={full ? 'md:col-span-2' : ''}>
       <label htmlFor={id} className="block text-[1.35rem] font-semibold text-gray-700 mb-1.5">
@@ -153,9 +164,12 @@ function Field({ label, id, type = 'text', placeholder, required, full }: { labe
     </div>
   )
 }
-function SelectField({ label, id, options, required }: { label: string; id: string; options: [string, string][]; required?: boolean }) {
+
+function SelectField({ label, id, options, required, full }: {
+  label: string; id: string; options: [string, string][]; required?: boolean; full?: boolean
+}) {
   return (
-    <div>
+    <div className={full ? 'md:col-span-2' : ''}>
       <label htmlFor={id} className="block text-[1.35rem] font-semibold text-gray-700 mb-1.5">
         {label}{required && <span className="text-[#e8533a] ml-1">*</span>}
       </label>
@@ -167,7 +181,9 @@ function SelectField({ label, id, options, required }: { label: string; id: stri
   )
 }
 
-function NavButtons({ onBack, onNext, nextLabel = 'Siguiente →', loading }: { onBack?: () => void; onNext?: () => void; nextLabel?: string; loading?: boolean }) {
+function NavButtons({ onBack, onNext, nextLabel = 'Siguiente →', loading }: {
+  onBack?: () => void; onNext?: () => void; nextLabel?: string; loading?: boolean
+}) {
   return (
     <div className="flex justify-between items-center mt-8 pt-6 border-t border-gray-100">
       {onBack ? (
@@ -182,10 +198,38 @@ function NavButtons({ onBack, onNext, nextLabel = 'Siguiente →', loading }: { 
   )
 }
 
+function SectionTitle({ children }: { children: React.ReactNode }) {
+  return (
+    <h3 className="font-[Martel_Sans] font-bold text-[1.6rem] text-[#07334d] mt-8 mb-1 md:col-span-2 border-b border-gray-100 pb-2">
+      {children}
+    </h3>
+  )
+}
+
+function YesNoQuestion({ question, name }: { question: string; name: string }) {
+  return (
+    <div className="md:col-span-2 p-4 bg-gray-50 rounded-xl">
+      <p className="text-[1.45rem] text-gray-700 mb-3">{question}</p>
+      <div className="flex gap-4">
+        <label className="flex items-center gap-2 cursor-pointer">
+          <input type="radio" name={name} value="no" defaultChecked className="accent-[#006b63] w-4 h-4" />
+          <span className="font-semibold text-[1.4rem]">No</span>
+        </label>
+        <label className="flex items-center gap-2 cursor-pointer">
+          <input type="radio" name={name} value="si" className="accent-[#e8533a] w-4 h-4" />
+          <span className="font-semibold text-[1.4rem] text-[#e8533a]">Sí</span>
+        </label>
+      </div>
+    </div>
+  )
+}
+
+/* ── Steps ──────────────────────────────────────────────────── */
+
 function Step1({ onNext }: { onNext: () => void }) {
   return (
     <div>
-      <h2 className="font-[Martel_Sans] font-bold text-[2.2rem] text-[#07334d] mb-1">Paso 1 — Datos personales</h2>
+      <h2 className="font-[Martel_Sans] font-bold text-[2.2rem] text-[#07334d] mb-1">Paso 1: Datos personales</h2>
       <p className="text-gray-500 text-[1.45rem] mb-7">Introduce los datos exactamente como aparecen en el pasaporte.</p>
       <FieldGroup>
         <Field label="Nombre(s)" id="nombre" placeholder="Como en el pasaporte" required />
@@ -195,11 +239,14 @@ function Step1({ onNext }: { onNext: () => void }) {
         <Field label="Ciudad de nacimiento" id="ciudad_nacimiento" required />
         <SelectField label="País de nacimiento" id="pais_nacimiento" required options={VWP_COUNTRIES} />
         <SelectField label="Nacionalidad" id="nacionalidad" required options={VWP_COUNTRIES} />
+        <Field label="Número de identificación nacional (DNI/NIE/NIF)" id="dni" placeholder="Ej: 12345678A" />
         <Field label="Email de contacto" id="email" type="email" required placeholder="Para enviarte el ESTA aprobado" />
-        <Field label="Teléfono" id="telefono" type="tel" placeholder="+34 600 000 000" />
+        <Field label="Confirmar email" id="email_confirm" type="email" required placeholder="Repite tu dirección de email" />
+        <Field label="Teléfono" id="telefono" type="tel" required placeholder="+34 600 000 000" />
         <Field label="Dirección" id="direccion" required placeholder="Calle y número" />
+        <Field label="Apartamento / piso (opcional)" id="apartamento" placeholder="Ej: 2B" />
         <Field label="Ciudad de residencia" id="ciudad_res" required />
-        <Field label="Código postal" id="cp" required />
+        <Field label="Provincia / región" id="provincia" placeholder="Ej: Asturias" />
         <SelectField label="País de residencia" id="pais_residencia" required options={VWP_COUNTRIES} />
       </FieldGroup>
       <NavButtons onNext={onNext} nextLabel="Siguiente: Datos del pasaporte →" />
@@ -210,7 +257,7 @@ function Step1({ onNext }: { onNext: () => void }) {
 function Step2({ qty, onBack, onNext }: { qty: number; onBack: () => void; onNext: () => void }) {
   return (
     <div>
-      <h2 className="font-[Martel_Sans] font-bold text-[2.2rem] text-[#07334d] mb-1">Paso 2 — Datos del pasaporte</h2>
+      <h2 className="font-[Martel_Sans] font-bold text-[2.2rem] text-[#07334d] mb-1">Paso 2: Datos del pasaporte</h2>
       <p className="text-gray-500 text-[1.45rem] mb-7">Asegúrate de que el pasaporte tiene chip electrónico (símbolo 📷).</p>
       {Array.from({ length: qty }, (_, i) => (
         <div key={i} className={i > 0 ? 'mt-8 pt-8 border-t border-gray-100' : ''}>
@@ -223,46 +270,186 @@ function Step2({ qty, onBack, onNext }: { qty: number; onBack: () => void; onNex
           </FieldGroup>
         </div>
       ))}
+      <NavButtons onBack={onBack} onNext={onNext} nextLabel="Siguiente: Más información →" />
+    </div>
+  )
+}
+
+function Step3({ onBack, onNext }: { onBack: () => void; onNext: () => void }) {
+  const [hasEmployer, setHasEmployer] = useState(false)
+  const [hasSocialMedia, setHasSocialMedia] = useState(false)
+
+  return (
+    <div>
+      <h2 className="font-[Martel_Sans] font-bold text-[2.2rem] text-[#07334d] mb-1">Paso 3: Más información</h2>
+      <p className="text-gray-500 text-[1.45rem] mb-7">Información adicional requerida por la CBP para tramitar el ESTA.</p>
+
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+
+        <SectionTitle>Otra ciudadanía o nacionalidad</SectionTitle>
+        <YesNoQuestion
+          question="¿Eres actualmente ciudadano o nacional de otro país distinto al de tu pasaporte?"
+          name="otra_ciudadania_actual"
+        />
+        <YesNoQuestion
+          question="¿Has sido alguna vez ciudadano o nacional de otro país?"
+          name="otra_ciudadania_anterior"
+        />
+
+        <SectionTitle>Información personal adicional</SectionTitle>
+        <YesNoQuestion
+          question="¿Te conocen por otros nombres o alias?"
+          name="otros_nombres"
+        />
+        <YesNoQuestion
+          question="¿Te han expedido alguna vez un pasaporte o documento de identidad para viajar de otro país?"
+          name="pasaporte_otro_pais"
+        />
+
+        <SectionTitle>Programa de viajeros de confianza CBP</SectionTitle>
+        <YesNoQuestion
+          question="¿Eres miembro del programa CBP Global Entry, NEXUS o SENTRI?"
+          name="global_entry"
+        />
+
+        <SectionTitle>Redes sociales (opcional)</SectionTitle>
+        <div className="md:col-span-2">
+          <p className="text-[1.4rem] text-gray-500 mb-4">La CBP solicita de forma voluntaria los identificadores de redes sociales del solicitante.</p>
+          <label className="flex items-center gap-3 cursor-pointer">
+            <input
+              type="checkbox"
+              checked={hasSocialMedia}
+              onChange={e => setHasSocialMedia(e.target.checked)}
+              className="w-5 h-5 accent-[#006b63] flex-shrink-0"
+            />
+            <span className="text-[1.45rem] font-semibold text-gray-700">Quiero facilitar mis redes sociales</span>
+          </label>
+        </div>
+        {hasSocialMedia && (
+          <>
+            <SelectField label="Plataforma" id="social_plataforma" options={SOCIAL_PLATFORMS} />
+            <Field label="Nombre de usuario" id="social_usuario" placeholder="tu_usuario (sin @)" />
+          </>
+        )}
+
+        <SectionTitle>Información de los padres</SectionTitle>
+        <Field label="Nombre del padre" id="padre_nombre" required placeholder="Nombre(s)" />
+        <Field label="Apellidos del padre" id="padre_apellidos" required placeholder="Apellido(s)" />
+        <Field label="Nombre de la madre" id="madre_nombre" required placeholder="Nombre(s)" />
+        <Field label="Apellidos de la madre" id="madre_apellidos" required placeholder="Apellido(s)" />
+
+        <SectionTitle>Información laboral</SectionTitle>
+        <div className="md:col-span-2">
+          <p className="text-[1.45rem] text-gray-700 mb-3">¿Tienes o has tenido empleo (actual o anterior)?</p>
+          <div className="flex gap-4">
+            <label className="flex items-center gap-2 cursor-pointer">
+              <input
+                type="radio"
+                name="tiene_empleo"
+                value="si"
+                checked={hasEmployer}
+                onChange={() => setHasEmployer(true)}
+                className="accent-[#006b63] w-4 h-4"
+              />
+              <span className="font-semibold text-[1.4rem]">Sí</span>
+            </label>
+            <label className="flex items-center gap-2 cursor-pointer">
+              <input
+                type="radio"
+                name="tiene_empleo"
+                value="no"
+                checked={!hasEmployer}
+                onChange={() => setHasEmployer(false)}
+                className="accent-[#006b63] w-4 h-4"
+              />
+              <span className="font-semibold text-[1.4rem]">No</span>
+            </label>
+          </div>
+        </div>
+        {hasEmployer && (
+          <>
+            <Field label="Cargo o puesto de trabajo" id="empleo_cargo" required placeholder="Ej: Director de ventas" />
+            <Field label="Nombre de la empresa" id="empleo_empresa" required />
+            <Field label="Dirección de la empresa (línea 1)" id="empleo_dir1" required placeholder="Calle y número" />
+            <Field label="Dirección (línea 2, opcional)" id="empleo_dir2" placeholder="Oficina, edificio..." />
+            <Field label="Ciudad" id="empleo_ciudad" required />
+            <Field label="Provincia / estado / región" id="empleo_provincia" />
+            <SelectField label="País" id="empleo_pais" required options={EMPLOYER_COUNTRIES} />
+            <Field label="Teléfono de la empresa" id="empleo_telefono" type="tel" required placeholder="+34 900 000 000" />
+          </>
+        )}
+
+      </div>
+
       <NavButtons onBack={onBack} onNext={onNext} nextLabel="Siguiente: Información del viaje →" />
     </div>
   )
 }
 
-function Step3({ qty, onBack, onNext }: { qty: number; onBack: () => void; onNext: () => void }) {
+function Step4({ qty, onBack, onNext }: { qty: number; onBack: () => void; onNext: () => void }) {
   return (
     <div>
-      <h2 className="font-[Martel_Sans] font-bold text-[2.2rem] text-[#07334d] mb-1">Paso 3 — Información del viaje</h2>
-      <p className="text-gray-500 text-[1.45rem] mb-7">Si no sabes el alojamiento exacto, puedes indicar la ciudad o un hotel provisional.</p>
-      <FieldGroup>
-        <Field label="Dirección de alojamiento en EE.UU." id="alojamiento_dir" placeholder="Calle, número" required />
+      <h2 className="font-[Martel_Sans] font-bold text-[2.2rem] text-[#07334d] mb-1">Paso 4: Información del viaje</h2>
+      <p className="text-gray-500 text-[1.45rem] mb-7">Indica el alojamiento y los datos de contacto durante tu estancia en EE.UU.</p>
+
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+
+        <SectionTitle>Destino del viaje</SectionTitle>
+        <YesNoQuestion
+          question="¿Tu viaje a EE.UU. es en tránsito hacia otro país?"
+          name="transito"
+        />
+
+        <SectionTitle>Contacto en EE.UU.</SectionTitle>
+        <Field label="Nombre del hotel o de tu contacto en EE.UU." id="contacto_eeuu_nombre" required placeholder="Ej: Hotel Marriott Times Square" full />
+        <Field label="Dirección de alojamiento en EE.UU." id="alojamiento_dir" required placeholder="Calle, número" full />
         <Field label="Ciudad (EE.UU.)" id="alojamiento_ciudad" required />
-        <Field label="Estado (EE.UU.)" id="alojamiento_estado" placeholder="Ej: New York, Florida…" required />
-        <Field label="Código postal (EE.UU.)" id="alojamiento_cp" placeholder="Ej: 10001" />
+        <Field label="Estado (EE.UU.)" id="alojamiento_estado" required placeholder="Ej: New York, Florida..." />
+        <Field label="Teléfono de contacto en EE.UU." id="contacto_eeuu_telefono" type="tel" required placeholder="+1 212 000 0000" />
+        <Field label="Código postal (EE.UU., opcional)" id="alojamiento_cp" placeholder="Ej: 10001" />
+
+        <SectionTitle>Datos del vuelo (opcionales)</SectionTitle>
         <Field label="Número de vuelo (ida)" id="vuelo_num" placeholder="Ej: IB6251" />
         <Field label="Fecha de llegada a EE.UU." id="fecha_llegada" type="date" />
-      </FieldGroup>
+
+        <SectionTitle>Contacto de emergencia</SectionTitle>
+        <p className="text-[1.4rem] text-gray-500 md:col-span-2">
+          Persona a quien contactar en caso de emergencia. Puede estar en España o en EE.UU.
+        </p>
+        <Field label="Apellidos del contacto de emergencia" id="emerg_apellidos" required />
+        <Field label="Nombre del contacto de emergencia" id="emerg_nombre" required />
+        <Field label="Email del contacto de emergencia" id="emerg_email" type="email" required />
+        <Field label="Teléfono del contacto de emergencia" id="emerg_telefono" type="tel" required placeholder="+34 600 000 000" />
+
+      </div>
+
       {qty > 1 && (
         <div className="mt-6 bg-blue-50 border border-blue-200 rounded-xl p-4 text-[1.4rem] text-blue-700">
-          Los datos de viaje son los mismos para todos los viajeros del grupo.
+          Los datos de viaje y contacto de emergencia son comunes para todos los viajeros del grupo.
         </div>
       )}
+
       <NavButtons onBack={onBack} onNext={onNext} nextLabel="Siguiente: Preguntas de elegibilidad →" />
     </div>
   )
 }
 
 const ELIG_QUESTIONS = [
-  '¿Tienes alguna enfermedad o trastorno físico o mental, eres adicto a drogas o has cometido algún delito penal que pudiera representar un peligro para la propiedad, la seguridad o el bienestar de los Estados Unidos o de sus ciudadanos?',
-  '¿Has sido arrestado, acusado, condenado o has cumplido condena en un tribunal penal de cualquier país por algún delito que resultara en daños graves a la propiedad, o serios daños a otras personas?',
-  '¿Has infringido o intentado infringir cualquier ley relacionada con sustancias controladas (drogas)?',
-  '¿Estás buscando empleo en los Estados Unidos, o has venido a los Estados Unidos anteriormente como trabajador inmigrante?',
-  '¿Has viajado a Irak, Siria, Irán, Libia, Corea del Norte, Somalia, Sudán o Yemen desde el 1 de marzo de 2011 o eres ciudadano de alguno de estos países?',
+  '¿Tienes alguna enfermedad o trastorno físico o mental, eres adicto a drogas, o padeces alguna de las siguientes enfermedades transmisibles: cólera, difteria, tuberculosis infecciosa, peste, viruela, fiebre amarilla, fiebres hemorrágicas víricas (incluidas ébola, lassa, marburg y crimea-congo) o enfermedades respiratorias graves transmisibles con riesgo de mortalidad?',
+  '¿Has sido alguna vez arrestado o condenado por un delito que resultara en daños graves a la propiedad, daños serios a otra persona o a una autoridad gubernamental?',
+  '¿Has infringido o intentado infringir alguna ley relacionada con la posesión, el consumo o la distribución de drogas ilegales?',
+  '¿Buscas participar o has participado alguna vez en actividades terroristas, espionaje, sabotaje o genocidio?',
+  '¿Has cometido alguna vez fraude o proporcionado información falsa para obtener, o ayudar a otros a obtener, un visado o la entrada en los Estados Unidos?',
+  '¿Estás buscando empleo en los Estados Unidos, o has trabajado anteriormente en EE.UU. sin permiso previo del Gobierno de los Estados Unidos?',
+  '¿Te han denegado alguna vez un visado para EE.UU., te han rechazado la entrada en los Estados Unidos, o has retirado tu solicitud de admisión en un puerto de entrada estadounidense?',
+  '¿Has permanecido alguna vez en los Estados Unidos más tiempo del periodo de admisión que te autorizó el Gobierno de los Estados Unidos?',
+  '¿Has viajado o estado presente en Cuba, Irán, Irak, Libia, Corea del Norte, Somalia, Sudán, Siria o Yemen desde el 1 de marzo de 2011?',
 ]
 
-function Step4({ onBack, onNext }: { onBack: () => void; onNext: () => void }) {
+function Step5({ onBack, onNext }: { onBack: () => void; onNext: () => void }) {
   return (
     <div>
-      <h2 className="font-[Martel_Sans] font-bold text-[2.2rem] text-[#07334d] mb-1">Paso 4 — Preguntas de elegibilidad</h2>
+      <h2 className="font-[Martel_Sans] font-bold text-[2.2rem] text-[#07334d] mb-1">Paso 5: Preguntas de elegibilidad</h2>
       <p className="text-gray-500 text-[1.45rem] mb-2">Son las mismas preguntas del formulario oficial de la CBP.</p>
       <div className="bg-amber-50 border border-amber-200 rounded-xl p-4 text-[1.4rem] text-amber-800 mb-7">
         La mayoría de viajeros españoles responde <strong>No</strong> a todas. Responder <strong>Sí</strong> no implica automáticamente el rechazo.
@@ -292,12 +479,12 @@ function Step4({ onBack, onNext }: { onBack: () => void; onNext: () => void }) {
   )
 }
 
-function Step5({ plan, qty, loading, onBack, onPay }: {
+function Step6({ plan, qty, loading, onBack, onPay }: {
   plan: typeof PLAN; qty: number; loading: boolean; onBack: () => void; onPay: () => void
 }) {
   return (
     <div>
-      <h2 className="font-[Martel_Sans] font-bold text-[2.2rem] text-[#07334d] mb-1">Paso 5 — Confirmación y pago</h2>
+      <h2 className="font-[Martel_Sans] font-bold text-[2.2rem] text-[#07334d] mb-1">Paso 6: Confirmación y pago</h2>
       <p className="text-gray-500 text-[1.45rem] mb-7">Revisa el resumen. Serás redirigido a la pasarela segura de Stripe.</p>
 
       <div className="bg-[#f9fafb] border border-gray-200 rounded-xl p-6 mb-6">
