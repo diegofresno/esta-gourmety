@@ -14,11 +14,11 @@ const VWP_COUNTRIES: [string, string][] = [
   ['AU','Australia'],['NZ','Nueva Zelanda'],['SG','Singapur'],['BN','Brunéi'],['CL','Chile'],['TW','Taiwán'],
 ]
 
-const EMPLOYER_COUNTRIES: [string, string][] = [
+const EMPLOYER_COUNTRIES: [string, string][] = ([
   ...VWP_COUNTRIES,
   ['US','Estados Unidos (EE.UU.)'],['CA','Canadá'],['MX','México'],['BR','Brasil'],
   ['AR','Argentina'],['CO','Colombia'],['MA','Marruecos'],['CN','China'],['IN','India'],
-].sort((a, b) => a[1].localeCompare(b[1], 'es'))
+] as [string, string][]).sort((a, b) => a[1].localeCompare(b[1], 'es'))
 
 const SOCIAL_PLATFORMS: [string, string][] = [
   ['twitter','Twitter / X'],['facebook','Facebook'],['instagram','Instagram'],
