@@ -24,7 +24,7 @@ ESTA USA by Gourmety es un servicio privado de asistencia en la tramitación del
 
 ## Páginas principales
 
-- /solicitar-esta — Formulario de solicitud multistep (5 pasos)
+- /solicitar-esta — Formulario de solicitud multistep (6 pasos)
 - /precios — Comparativa de planes con desglose de tasas
 - /que-es-el-esta — Guía completa sobre el ESTA
 - /como-solicitar-el-esta — Proceso paso a paso

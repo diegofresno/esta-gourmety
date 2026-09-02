@@ -250,6 +250,26 @@ Duración de la estancia: la visa B-2 no fija la duración. El agente de la CBP 
 
 Si la deniegan: no es definitiva. Se puede volver a solicitar cuando cambie la situación. La denegación más común es por sección 214(b), insuficientes vínculos con España.
 
+### Foto selfie para el ESTA: requisitos y cómo hacerla bien (2026)
+URL: https://estausa.es/blog/esta-foto-selfie-requisitos
+Fecha: 2026-09-02
+
+El ESTA exige una foto selfie del solicitante, distinta a la foto del pasaporte. Desde abril de 2026, el portal del CBP aplica un control automático mucho más estricto: si la imagen no cumple los criterios, el sistema no permite continuar hasta que se suba una foto válida.
+
+Diferencia clave: el ESTA pide dos imágenes distintas. La imagen biográfica del pasaporte (leída del chip) y una selfie nueva del solicitante, que el sistema compara para verificar la identidad.
+
+Requisitos de la foto selfie: fondo claro y uniforme (blanco, gris claro o crema), sin sombras; cara de frente ocupando entre el 50% y 70% de la altura de la imagen; expresión neutra con ambos ojos abiertos; sin gafas (prohibidas desde noviembre de 2016); sin sombreros ni accesorios en la cabeza; sin filtros ni retoques; sin flash directo ni sombras marcadas.
+
+Especificaciones técnicas: formato JPEG, dimensiones 600x600 a 1200x1200 px, proporción cuadrada, máximo 240 KB, espacio de color sRGB.
+
+Cómo hacerla en casa: usar luz natural indirecta (frente a una ventana), fondo de pared blanca o sábana clara, cámara trasera del móvil si es posible, sin modo retrato ni filtros de belleza, revisar el encuadre antes de subir.
+
+El proceso de rechazo en el portal: si la foto falla el control automático, aparece primero un aviso genérico; si falla una segunda vez, el portal muestra instrucciones específicas sobre el problema concreto y pide una nueva imagen.
+
+Errores más comunes: gafas, usar la foto del pasaporte, fondo con texturas, sombras en el rostro, filtros de belleza, capturas de pantalla de otras fotos, ropa del mismo color que el fondo.
+
+En solicitudes de grupo, cada viajero necesita su propia selfie individual.
+
 ---
 
 ## Datos de contacto y empresa
