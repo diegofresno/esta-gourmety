@@ -48,13 +48,13 @@ export default function HeroFormCard() {
         <label style={{display:'block',fontSize:'1.3rem',fontWeight:700,color:'#473f4b',marginBottom:'.5rem'}}>Plan de tramitación</label>
         <div style={{background:'#fafbfc',border:'1.5px solid #d8d9eb',borderRadius:'8px',padding:'1.1rem 1.4rem',display:'flex',alignItems:'center',gap:'.8rem',fontSize:'1.5rem',fontWeight:600,color:'#473f4b'}}>
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#006b63" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-          Estándar — aprobación en hasta 72 h
+          Estándar: aprobación en hasta 72 h
         </div>
       </div>
 
       <div style={{background:'#fafbfc',borderRadius:'8px',padding:'1.4rem 1.6rem',margin:'1.6rem 0'}}>
         <div style={{display:'flex',justifyContent:'space-between',alignItems:'center',fontSize:'1.4rem',color:'#445462',marginBottom:'.6rem'}}>
-          <span>Tasa gubernamental (CBP) <small style={{color:'#919caa',fontSize:'1.1rem'}}>≈$40.27 USD</small></span>
+          <span>Tasa gubernamental (CBP) <small style={{color:'#919caa',fontSize:'1.1rem'}}>≈$40.62 USD</small></span>
           <span style={{fontWeight:700,color:'#07334d'}}>{govFee} €</span>
         </div>
         <div style={{display:'flex',justifyContent:'space-between',alignItems:'center',fontSize:'1.4rem',color:'#445462',marginBottom:'.6rem'}}>

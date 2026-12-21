@@ -5,7 +5,7 @@ import JsonLd from '@/components/JsonLd'
 import FAQAccordion from '@/components/FAQAccordion'
 
 export const metadata: Metadata = {
-  title: 'Países del Visa Waiver Program — Lista completa 2026',
+  title: 'Países del Visa Waiver Program: lista completa 2026',
   description: 'Lista de los 41 países del Visa Waiver Program que pueden solicitar el ESTA para viajar a EE.UU. sin visado. España, Alemania, Francia y más.',
   alternates: { canonical: 'https://estausa.es/paises-visa-waiver' },
 }

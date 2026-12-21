@@ -5,7 +5,7 @@ import JsonLd from '@/components/JsonLd'
 import FAQAccordion from '@/components/FAQAccordion'
 
 export const metadata: Metadata = {
-  title: 'Preguntas frecuentes sobre el ESTA USA — FAQ completo 2026',
+  title: 'Preguntas frecuentes sobre el ESTA USA: FAQ completo 2026',
   description: 'Resuelve todas tus dudas sobre el ESTA: qué es, requisitos, solicitud, precios, validez, estados y más. Respuestas en español por expertos.',
   alternates: { canonical: 'https://estausa.es/faq' },
 }
@@ -71,7 +71,7 @@ const faqsSolicitud = [
   },
   {
     q: '¿Qué pasa si me deniegan el ESTA?',
-    a: 'Si el ESTA es denegado ("Travel Not Authorized"), deberás solicitar una visa B-1/B-2 en el consulado americano. La tasa de autorización CBP (21 USD) se reembolsa en caso de denegación; la tasa de tramitación (21 USD) no.',
+    a: 'Si el ESTA es denegado ("Travel Not Authorized"), deberás solicitar una visa B-1/B-2 en el consulado americano. La tasa de solicitud de la CBP (10,62 USD) no se devuelve; la de autorización (30 USD) solo se cobra si el ESTA se aprueba.',
   },
   {
     q: '¿Se puede renovar el ESTA?',
@@ -82,15 +82,15 @@ const faqsSolicitud = [
 const faqsPrecios = [
   {
     q: '¿Cuánto cuesta el ESTA en 2026?',
-    a: 'El precio total incluye la tasa CBP oficial (~37€, equivalente a ~42 USD) más los honorarios de gestión asistida de Gourmety. Los planes son: Estándar 62€ (hasta 72h), Express 77€ (hasta 24h) y Urgente 92€ (hasta 3h).',
+    a: 'El precio total incluye la tasa CBP oficial (~37€, equivalente a 40,62 USD) más los honorarios de gestión asistida de Gourmety. Los planes son: Estándar 62€ (hasta 72h), Express 77€ (hasta 24h) y Urgente 92€ (hasta 3h).',
   },
   {
     q: '¿Por qué ha subido el precio del ESTA?',
-    a: 'En octubre de 2025 el Gobierno de EE.UU. triplicó la tasa del ESTA, pasando de 14 USD a 42 USD (21 USD de tramitación + 21 USD de autorización). Este cambio fue decidido unilateralmente por el DHS y afecta a cualquier servicio de tramitación.',
+    a: 'El Gobierno de EE.UU. subió la tasa del ESTA de 21 USD a 40,62 USD (10,62 USD de solicitud + 30 USD de autorización). Es una tasa oficial y afecta a cualquier servicio de tramitación.',
   },
   {
     q: '¿La tasa CBP se devuelve si me deniegan?',
-    a: 'Parcialmente: los 21 USD de la tasa de autorización se reembolsan. Los 21 USD de tramitación no. Los honorarios de gestión de Gourmety tampoco son reembolsables si la tramitación fue correcta.',
+    a: 'Parcialmente: la tasa de solicitud (10,62 USD) no se devuelve, y la de autorización (30 USD) solo se cobra si el ESTA se aprueba. Los honorarios de gestión de Gourmety tampoco son reembolsables si la tramitación fue correcta.',
   },
 ]
 

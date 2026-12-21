@@ -210,7 +210,7 @@ export default function HomePage() {
               </Link>
             </div>
           </div>
-          <p style={{textAlign:'center',fontSize:'1.3rem',color:'#919caa'}}>* Tasa oficial CBP: $40.27 USD por solicitante (vigente desde sep. 2025). El equivalente en euros varía con el tipo de cambio EUR/USD.</p>
+          <p style={{textAlign:'center',fontSize:'1.3rem',color:'#919caa'}}>* Tasa oficial CBP: $40.62 USD por solicitante. El equivalente en euros varía con el tipo de cambio EUR/USD.</p>
         </div>
       </section>
 

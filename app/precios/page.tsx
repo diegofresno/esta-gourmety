@@ -5,7 +5,7 @@ import JsonLd from '@/components/JsonLd'
 import FAQAccordion from '@/components/FAQAccordion'
 
 export const metadata: Metadata = {
-  title: 'Precios ESTA USA 2026 — Cuánto cuesta tramitarlo con Gourmety',
+  title: 'Precios ESTA USA 2026: cuánto cuesta tramitarlo con Gourmety',
   description: 'Precios actualizados del ESTA USA en 2026: tasa CBP oficial + gestión. Planes Estándar 62€, Express 77€ y Urgente 92€ con revisión humana incluida.',
   alternates: { canonical: 'https://estausa.es/precios' },
 }
@@ -13,15 +13,15 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: '¿Cuánto cuesta el ESTA oficial?',
-    a: 'El Gobierno de EE.UU. (CBP) cobra una tasa total de 21 USD por la parte de tramitación y otros 21 USD por la autorización en sí. A tipos de cambio actuales (2026) esto equivale aproximadamente a 37-38€ en total. Gourmety añade sus honorarios de gestión asistida por encima de esa tasa: 25€ en el plan Estándar, 40€ en Express y 55€ en Urgente.',
+    a: 'El Gobierno de EE.UU. (CBP) cobra una tasa total de 40,62 USD: 10,62 USD por la solicitud y otros 30 USD por la autorización, que solo se cobran si el ESTA se aprueba. A tipos de cambio actuales (2026) esto equivale aproximadamente a 37-38€ en total. Gourmety añade sus honorarios de gestión asistida por encima de esa tasa: 25€ en el plan Estándar, 40€ en Express y 55€ en Urgente.',
   },
   {
     q: '¿Por qué ha subido el precio del ESTA?',
-    a: 'En octubre de 2025, el Gobierno de EE.UU. actualizó la estructura de tasas del ESTA. La CBP ahora cobra una tasa diferenciada por tramitación (21 USD) más la tasa de autorización (21 USD), sumando un total de 42 USD por solicitud, frente a los 14 USD anteriores. Esta es la razón principal del aumento del precio total desde 2025.',
+    a: 'El Gobierno de EE.UU. subió la tasa del ESTA. La CBP ahora cobra 10,62 USD por la solicitud más 30 USD de autorización, un total de 40,62 USD, frente a los 21 USD anteriores. Esta es la razón principal del aumento del precio total desde 2025.',
   },
   {
     q: '¿La tasa CBP se devuelve si me deniegan?',
-    a: 'Parcialmente. La CBP devuelve 21 USD (la parte de autorización) si el ESTA es denegado. Los otros 21 USD (tasa de tramitación) no son reembolsables en ningún caso. Los honorarios de gestión de Gourmety tampoco son reembolsables si la denegación se debe a causas ajenas a Gourmety (datos del pasaporte correctamente tramitados pero elegibilidad denegada por la CBP).',
+    a: 'Parcialmente. La tasa de solicitud de la CBP (10,62 USD) no es reembolsable en ningún caso, y la de autorización (30 USD) solo se cobra si el ESTA se aprueba. Los honorarios de gestión de Gourmety tampoco son reembolsables si la denegación se debe a causas ajenas a Gourmety (datos del pasaporte correctamente tramitados pero elegibilidad denegada por la CBP).',
   },
   {
     q: '¿Qué incluye el precio?',
@@ -77,7 +77,7 @@ const plans = [
 const productSchemas = plans.filter(p => p.name === 'Estándar').map((plan) => ({
   '@context': 'https://schema.org',
   '@type': 'Product',
-  name: `ESTA USA — Plan ${plan.name}`,
+  name: `ESTA USA: plan ${plan.name}`,
   description: `Tramitación asistida del ESTA con revisión humana y soporte en español. Plazo: ${plan.time}.`,
   url: 'https://estausa.es/precios',
   brand: { '@type': 'Brand', name: 'ESTA USA by Gourmety' },
@@ -193,10 +193,10 @@ export default function PreciosPage() {
               </thead>
               <tbody>
                 {[
-                  ['Tasa de tramitación CBP (Processing Fee)', '~11€ (~12 USD)', 'No'],
-                  ['Tasa de autorización CBP (Authorization Fee)', '~19€ (~21 USD)', 'Solo si deniegan'],
-                  ['Total tasa CBP', '~37€ (~42 USD en total)', '—'],
-                  ['Honorarios Gourmety — Estándar', '25€', 'No'],
+                  ['Tasa de solicitud CBP (Application Fee)', '~10€ (10,62 USD)', 'No'],
+                  ['Tasa de autorización CBP (Authorization Fee)', '~28€ (30 USD)', 'Solo se cobra si se aprueba'],
+                  ['Total tasa CBP', '~37€ (40,62 USD en total)', '-'],
+                  ['Honorarios Gourmety (Estándar)', '25€', 'No'],
                 ].map(([c, i, r], idx) => (
                   <tr key={idx} className={idx % 2 === 0 ? 'bg-gray-50' : 'bg-white'}>
                     <td className="px-4 py-3 text-gray-700">{c}</td>
@@ -230,12 +230,12 @@ export default function PreciosPage() {
               </thead>
               <tbody>
                 <tr className="bg-gray-50">
-                  <td className="px-4 py-3 text-gray-700">Hasta septiembre 2025</td>
-                  <td className="px-4 py-3 text-gray-700">14 USD (~13€)</td>
+                  <td className="px-4 py-3 text-gray-700">Antes</td>
+                  <td className="px-4 py-3 text-gray-700">21 USD (~19€)</td>
                 </tr>
                 <tr className="bg-white">
-                  <td className="px-4 py-3 text-gray-700 font-semibold">Desde octubre 2025</td>
-                  <td className="px-4 py-3 font-semibold text-[#07334d]">42 USD (~37€) — triplicada</td>
+                  <td className="px-4 py-3 text-gray-700 font-semibold">Ahora</td>
+                  <td className="px-4 py-3 font-semibold text-[#07334d]">40,62 USD (~37€), casi el doble</td>
                 </tr>
               </tbody>
             </table>

@@ -9,10 +9,10 @@ import CookieBanner from '@/components/CookieBanner'
 export const metadata: Metadata = {
   metadataBase: new URL('https://estausa.es'),
   title: {
-    default: 'ESTA USA — Tramitación asistida en español | ESTA USA by Gourmety',
+    default: 'ESTA USA: tramitación asistida en español | ESTA USA by Gourmety',
     template: '%s | ESTA USA by Gourmety',
   },
-  description: 'Tramita tu ESTA para Estados Unidos con revisión humana incluida. En español. Aprobación en 72h, 24h o 3h. Desde 62€ con tasa CBP incluida.',
+  description: 'Servicio privado de tramitación del ESTA para EEUU, en español y con revisión humana incluida. Desde 62 € con la tasa oficial incluida.',
   keywords: ['esta usa', 'solicitar esta', 'esta estados unidos', 'tramitar esta'],
   alternates: { canonical: 'https://estausa.es' },
   openGraph: {

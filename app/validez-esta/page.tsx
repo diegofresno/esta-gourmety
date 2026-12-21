@@ -5,7 +5,7 @@ import JsonLd from '@/components/JsonLd'
 import FAQAccordion from '@/components/FAQAccordion'
 
 export const metadata: Metadata = {
-  title: 'Validez del ESTA USA — Cuánto dura y cuándo renovarlo 2026',
+  title: 'Validez del ESTA USA: cuánto dura y cuándo renovarlo 2026',
   description: 'El ESTA es válido durante 2 años o hasta que caduca el pasaporte. Descubre cuánto dura, cuándo renovarlo y cuántas veces puedes entrar a EE.UU.',
   alternates: { canonical: 'https://estausa.es/validez-esta' },
 }

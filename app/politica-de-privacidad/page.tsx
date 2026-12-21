@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import PageHero from '@/components/PageHero'
 
 export const metadata: Metadata = {
-  title: 'Política de Privacidad — ESTA USA by Gourmety',
+  title: 'Política de Privacidad',
   description: 'Política de privacidad del servicio estausa.es, operado por Gourmety Viajes S.L. Información sobre el tratamiento de tus datos personales.',
   alternates: { canonical: 'https://estausa.es/politica-de-privacidad' },
   robots: { index: false, follow: false },
@@ -24,7 +24,7 @@ export default function PoliticaPrivacidadPage() {
       <PageHero
         breadcrumb={[{ label: 'Inicio', href: '/' }, { label: 'Política de Privacidad' }]}
         title="Política de Privacidad"
-        subtitle="Cómo tratamos tus datos personales en estausa.es — RGPD 2016/679"
+        subtitle="Cómo tratamos tus datos personales en estausa.es (RGPD 2016/679)"
       />
 
       <div style={S.wrap}>
