@@ -82,7 +82,7 @@ const faqsSolicitud = [
 const faqsPrecios = [
   {
     q: '¿Cuánto cuesta el ESTA en 2026?',
-    a: 'El precio total incluye la tasa CBP oficial (~37€, equivalente a 40,62 USD) más los honorarios de gestión asistida de Gourmety. Los planes son: Estándar 62€ (hasta 72h), Express 77€ (hasta 24h) y Urgente 92€ (hasta 3h).',
+    a: 'El precio total incluye la tasa CBP oficial (~37€, equivalente a 40,62 USD) más los honorarios de gestión asistida de Gourmety. El plan es el Estándar, 62€ con respuesta en hasta 72h.',
   },
   {
     q: '¿Por qué ha subido el precio del ESTA?',
@@ -231,7 +231,7 @@ export default function FaqPage() {
           <FAQAccordion items={faqsPrecios} />
           <div className="mt-4">
             <Link href="/precios" className="text-[#006b63] font-bold text-[1.4rem] hover:underline">
-              Ver todos los planes y precios →
+              Ver el plan y el desglose de precios →
             </Link>
           </div>
         </section>

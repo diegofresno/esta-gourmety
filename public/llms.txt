@@ -9,7 +9,7 @@ ESTA USA by Gourmety es un servicio privado de asistencia en la tramitación del
 ## Qué ofrecemos
 
 - Tramitación asistida del ESTA en español con revisión humana
-- Tres planes: Estándar (72h, 62€), Express (24h, 77€), Urgente (3h, 92€)
+- Plan Estándar: respuesta en hasta 72h, 62€ con la tasa CBP incluida
 - Todos los precios incluyen la tasa gubernamental CBP (≈37€ desde octubre 2025)
 - Soporte por WhatsApp, email y teléfono en español
 - Válido para ciudadanos de los 41 países del Visa Waiver Program
