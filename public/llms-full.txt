@@ -1,4 +1,4 @@
-# ESTA USA by Gourmety — Contenido completo para LLMs
+# ESTA USA by Gourmety: Contenido completo para LLMs
 
 ## Sobre este sitio
 
@@ -7,7 +7,7 @@ ESTA USA by Gourmety es un servicio privado de asistencia en la tramitación del
 Aviso importante: Somos un servicio privado de asistencia. No somos ni estamos afiliados al Gobierno de los Estados Unidos ni a la CBP. Los viajeros pueden tramitar el ESTA directamente y sin coste adicional en https://esta.cbp.dhs.gov.
 
 Web: https://estausa.es
-Empresa: Gourmety — https://www.gourmety.com
+Empresa: Gourmety (https://www.gourmety.com)
 Contacto: esta@gourmety.com
 
 ---
@@ -24,16 +24,16 @@ Contacto: esta@gourmety.com
 
 ## Páginas principales
 
-- /solicitar-esta — Formulario de solicitud multistep (6 pasos)
-- /precios — Comparativa de planes con desglose de tasas
-- /que-es-el-esta — Guía completa sobre el ESTA
-- /como-solicitar-el-esta — Proceso paso a paso
-- /requisitos-esta — Elegibilidad y países VWP
-- /validez-esta — Duración, renovación y caducidad
-- /paises-visa-waiver — Los 42 países del VWP
-- /verificar-estado-esta — Cómo comprobar el estado
-- /faq — Preguntas frecuentes completas
-- /blog — Artículos y guías sobre ESTA y viajes a EE.UU.
+- /solicitar-esta: Formulario de solicitud multistep (6 pasos)
+- /precios: Comparativa de planes con desglose de tasas
+- /que-es-el-esta: Guía completa sobre el ESTA
+- /como-solicitar-el-esta: Proceso paso a paso
+- /requisitos-esta: Elegibilidad y países VWP
+- /validez-esta: Duración, renovación y caducidad
+- /paises-visa-waiver: Los 42 países del VWP
+- /verificar-estado-esta: Cómo comprobar el estado
+- /faq: Preguntas frecuentes completas
+- /blog: Artículos y guías sobre ESTA y viajes a EE.UU.
 
 ---
 
