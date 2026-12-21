@@ -19,7 +19,7 @@ ESTA USA by Gourmety es un servicio privado de asistencia en la tramitación del
 - El ESTA es una autorización electrónica de viaje (no es un visado)
 - Permite hasta 90 días por estancia, entradas múltiples, durante 2 años
 - Es obligatorio para ciudadanos de países VWP antes de embarcar hacia EE.UU.
-- Tasa oficial CBP: $4 (procesamiento) + $36.27 (autorización) = $40.27 USD (desde oct 2025)
+- Tasa oficial CBP: $10.62 (solicitud) + $30 (autorización) = $40.62 USD
 - La aprobación es habitualmente en minutos o pocas horas
 
 ## Páginas principales
