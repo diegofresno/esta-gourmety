@@ -1,4 +1,4 @@
-# ESTA USA by Gourmety — llms.txt
+# ESTA USA by Gourmety: llms.txt
 
 ## Quiénes somos
 
@@ -24,16 +24,16 @@ ESTA USA by Gourmety es un servicio privado de asistencia en la tramitación del
 
 ## Páginas principales
 
-- /solicitar-esta — Formulario de solicitud multistep (6 pasos)
-- /precios — Comparativa de planes con desglose de tasas
-- /que-es-el-esta — Guía completa sobre el ESTA
-- /como-solicitar-el-esta — Proceso paso a paso
-- /requisitos-esta — Elegibilidad y países VWP
-- /validez-esta — Duración, renovación y caducidad
-- /paises-visa-waiver — Los 41 países del VWP
-- /verificar-estado-esta — Cómo comprobar el estado
-- /faq — Preguntas frecuentes completas
-- /blog — Artículos y guías sobre ESTA y viajes a EE.UU.
+- /solicitar-esta: Formulario de solicitud multistep (6 pasos)
+- /precios: Comparativa de planes con desglose de tasas
+- /que-es-el-esta: Guía completa sobre el ESTA
+- /como-solicitar-el-esta: Proceso paso a paso
+- /requisitos-esta: Elegibilidad y países VWP
+- /validez-esta: Duración, renovación y caducidad
+- /paises-visa-waiver: Los 41 países del VWP
+- /verificar-estado-esta: Cómo comprobar el estado
+- /faq: Preguntas frecuentes completas
+- /blog: Artículos y guías sobre ESTA y viajes a EE.UU.
 
 ## Versión extendida
 
@@ -42,4 +42,4 @@ Contenido completo del sitio (artículos de blog incluidos): https://estausa.es/
 ## Contacto
 
 Web: https://estausa.es
-Empresa: Gourmety — https://www.gourmety.com
+Empresa: Gourmety (https://www.gourmety.com)
