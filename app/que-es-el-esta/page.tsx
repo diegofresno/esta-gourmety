@@ -5,7 +5,7 @@ import JsonLd from '@/components/JsonLd'
 import FAQAccordion from '@/components/FAQAccordion'
 
 export const metadata: Metadata = {
-  title: 'Qué es el ESTA USA — Guía completa 2026',
+  title: 'Qué es el ESTA USA: guía completa 2026',
   description: 'El ESTA es la autorización electrónica de viaje para entrar a EE.UU. sin visado. Descubre qué es, quién lo necesita y cómo funciona.',
   alternates: { canonical: 'https://estausa.es/que-es-el-esta' },
 }
@@ -36,7 +36,7 @@ const faqs = [
 const articleSchema = {
   '@context': 'https://schema.org',
   '@type': 'Article',
-  headline: 'Qué es el ESTA USA — Guía completa 2026',
+  headline: 'Qué es el ESTA USA: guía completa 2026',
   description: 'El ESTA es la autorización electrónica de viaje para entrar a EE.UU. sin visado. Descubre qué es, quién lo necesita y cómo funciona.',
   url: 'https://estausa.es/que-es-el-esta',
   publisher: {
@@ -79,7 +79,7 @@ export default function QueEsElEstaPage() {
           </p>
         </section>
 
-        {/* No es una visa — diferencias */}
+        {/* No es una visa: diferencias */}
         <section className="mb-12">
           <h2 className="font-[Martel_Sans] font-black text-[2.6rem] text-[#07334d] mb-4">
             ESTA vs Visa B-1/B-2: diferencias clave

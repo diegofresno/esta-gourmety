@@ -5,7 +5,7 @@ import JsonLd from '@/components/JsonLd'
 import FAQAccordion from '@/components/FAQAccordion'
 
 export const metadata: Metadata = {
-  title: 'Requisitos para solicitar el ESTA USA — Lista completa 2026',
+  title: 'Requisitos para solicitar el ESTA USA: lista completa 2026',
   description: 'Conoce todos los requisitos para solicitar el ESTA USA: países del VWP, tipo de pasaporte, restricciones por antecedentes o viajes a países conflictivos.',
   alternates: { canonical: 'https://estausa.es/requisitos-esta' },
 }

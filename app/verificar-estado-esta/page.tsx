@@ -5,7 +5,7 @@ import JsonLd from '@/components/JsonLd'
 import FAQAccordion from '@/components/FAQAccordion'
 
 export const metadata: Metadata = {
-  title: 'Verificar estado de tu ESTA USA — Comprueba tu autorización',
+  title: 'Verificar estado de tu ESTA USA: comprueba tu autorización',
   description: 'Cómo verificar el estado de tu ESTA: Autorizado, Pendiente o No Autorizado. Instrucciones en español y enlace al verificador oficial de la CBP.',
   alternates: { canonical: 'https://estausa.es/verificar-estado-esta' },
 }
@@ -170,7 +170,7 @@ export default function VerificarEstadoEstaPage() {
                 Tu ESTA ha sido denegado. La CBP no te autoriza a viajar a EE.UU. bajo el Visa Waiver Program. Esto no significa que no puedas entrar a EE.UU., sino que deberás solicitar una visa B-1/B-2 en el consulado americano de tu país.
               </p>
               <p className="text-[1.5rem] text-red-700 font-semibold">
-                Qué hacer: no intentes volar a EE.UU. sin resolver tu situación migratoria. Solicita cita en la embajada o consulado de EE.UU. para solicitar una visa B-1/B-2. La tasa de autorización CBP (21 USD) se reembolsa en caso de denegación; la tasa de tramitación (21 USD) no.
+                Qué hacer: no intentes volar a EE.UU. sin resolver tu situación migratoria. Solicita cita en la embajada o consulado de EE.UU. para solicitar una visa B-1/B-2. La tasa de solicitud de la CBP (10,62 USD) no se devuelve; la de autorización (30 USD) solo se cobra si el ESTA se aprueba.
               </p>
             </div>
           </div>

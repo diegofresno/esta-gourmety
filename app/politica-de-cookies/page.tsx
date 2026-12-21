@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import PageHero from '@/components/PageHero'
 
 export const metadata: Metadata = {
-  title: 'Política de Cookies — ESTA USA by Gourmety',
+  title: 'Política de Cookies',
   description: 'Información sobre las cookies utilizadas en estausa.es: qué son, qué tipos usamos y cómo puedes gestionarlas.',
   alternates: { canonical: 'https://estausa.es/politica-de-cookies' },
   robots: { index: false, follow: false },

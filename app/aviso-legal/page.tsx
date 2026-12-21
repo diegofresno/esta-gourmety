@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import PageHero from '@/components/PageHero'
 
 export const metadata: Metadata = {
-  title: 'Aviso Legal — ESTA USA by Gourmety',
+  title: 'Aviso Legal',
   description: 'Aviso legal de estausa.es, servicio de tramitación del ESTA operado por Gourmety Viajes S.L.',
   alternates: { canonical: 'https://estausa.es/aviso-legal' },
   robots: { index: false, follow: false },

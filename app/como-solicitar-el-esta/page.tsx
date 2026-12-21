@@ -29,7 +29,7 @@ const faqs = [
   },
   {
     q: '¿Qué pasa si me deniegan el ESTA?',
-    a: 'Si tu ESTA es denegado (estado "No autorizado"), deberás solicitar una visa B-1/B-2 en el consulado o embajada de EE.UU. de tu país. La tasa gubernamental de 21 USD (la parte de autorización) no se devuelve. La denegación del ESTA no implica automáticamente que te denieguen la visa, pero sí deberás explicar las circunstancias en la entrevista consular.',
+    a: 'Si tu ESTA es denegado (estado "No autorizado"), deberás solicitar una visa B-1/B-2 en el consulado o embajada de EE.UU. de tu país. De la tasa gubernamental, la de solicitud (10,62 USD) no se devuelve, y la de autorización (30 USD) solo se cobra si el ESTA se aprueba. La denegación del ESTA no implica automáticamente que te denieguen la visa, pero sí deberás explicar las circunstancias en la entrevista consular.',
   },
 ]
 
@@ -157,7 +157,7 @@ export default function ComoSolicitarEstaPage() {
               {
                 n: '4',
                 t: 'Realiza el pago',
-                d: 'El precio incluye la tasa oficial de la CBP (21 USD no reembolsables + 17 USD de autorización, equivalente a ~37€) más los honorarios de tramitación asistida de Gourmety. El pago se procesa de forma segura a través de Stripe (cifrado PCI DSS).',
+                d: 'El precio incluye la tasa oficial de la CBP (40,62 USD: 10,62 USD de solicitud, que no se reembolsan, + 30 USD de autorización, equivalente a ~37€ en total) más los honorarios de tramitación asistida de Gourmety. El pago se procesa de forma segura a través de Stripe (cifrado PCI DSS).',
               },
               {
                 n: '5',
