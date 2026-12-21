@@ -5,8 +5,8 @@ import HeroFormCard from '@/components/HeroFormCard'
 import FAQAccordion from '@/components/FAQAccordion'
 
 export const metadata: Metadata = {
-  title: 'ESTA USA · Gourmety — Tramita tu autorización de viaje a EE.UU.',
-  description: 'Tramita tu ESTA para viajar a Estados Unidos en español. Revisión humana incluida. Aprobación en hasta 72 horas. Tasa CBP incluida.',
+  title: 'ESTA USA y EEUU: te lo tramitamos todo en español',
+  description: 'Servicio privado de tramitación del ESTA para EEUU, en español. Revisamos tu solicitud y la enviamos a la CBP. Desde 62 €, con la tasa oficial incluida.',
   alternates: { canonical: 'https://estausa.es' },
 }
 
@@ -131,7 +131,7 @@ export default function HomePage() {
               ✈ Especialistas en viajes a EE.UU. desde 2010
             </div>
             <h1 style={{fontFamily:'"Martel Sans",Georgia,serif',fontSize:'4.2rem',fontWeight:900,color:'#fff',lineHeight:1.15,marginBottom:'1.8rem'}}>
-              Tu ESTA para<br/>Estados Unidos,<br/><em style={{color:'#f5a898',fontStyle:'normal'}}>sin complicaciones</em>
+              Tu ESTA para EEUU,<br/><em style={{color:'#f5a898',fontStyle:'normal'}}>tramitado por nosotros</em>
             </h1>
             <p style={{color:'rgba(255,255,255,.75)',fontSize:'1.8rem',marginBottom:'2.4rem',lineHeight:1.5}}>
               Nos encargamos de toda la gestión. Tú solo nos das los datos y nosotros tramitamos la autorización ESTA ante la CBP en tu nombre.
