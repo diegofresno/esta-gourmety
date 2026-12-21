@@ -6,14 +6,14 @@ import FAQAccordion from '@/components/FAQAccordion'
 
 export const metadata: Metadata = {
   title: 'Precios ESTA USA 2026: cuánto cuesta tramitarlo con Gourmety',
-  description: 'Precios actualizados del ESTA USA en 2026: tasa CBP oficial + gestión. Planes Estándar 62€, Express 77€ y Urgente 92€ con revisión humana incluida.',
+  description: 'Precios actualizados del ESTA USA en 2026: tasa CBP oficial + gestión. Plan Estándar 62€ con la tasa oficial y la revisión humana incluidas.',
   alternates: { canonical: 'https://estausa.es/precios' },
 }
 
 const faqs = [
   {
     q: '¿Cuánto cuesta el ESTA oficial?',
-    a: 'El Gobierno de EE.UU. (CBP) cobra una tasa total de 40,62 USD: 10,62 USD por la solicitud y otros 30 USD por la autorización, que solo se cobran si el ESTA se aprueba. A tipos de cambio actuales (2026) esto equivale aproximadamente a 37-38€ en total. Gourmety añade sus honorarios de gestión asistida por encima de esa tasa: 25€ en el plan Estándar, 40€ en Express y 55€ en Urgente.',
+    a: 'El Gobierno de EE.UU. (CBP) cobra una tasa total de 40,62 USD: 10,62 USD por la solicitud y otros 30 USD por la autorización, que solo se cobran si el ESTA se aprueba. A tipos de cambio actuales (2026) esto equivale aproximadamente a 37-38€ en total. Gourmety añade sus honorarios de gestión asistida por encima de esa tasa: 25€ en el plan Estándar, que con la tasa suma 62€.',
   },
   {
     q: '¿Por qué ha subido el precio del ESTA?',
@@ -25,7 +25,7 @@ const faqs = [
   },
   {
     q: '¿Qué incluye el precio?',
-    a: 'El precio de Gourmety incluye: (1) la tasa oficial completa de la CBP (~37€), (2) revisión humana de la solicitud antes de enviarla, (3) tramitación ante el sistema oficial esta.cbp.dhs.gov, (4) notificación por email del resultado, y (5) soporte en español por WhatsApp y email durante el proceso. El plan Express y Urgente añaden tiempos de gestión garantizados.',
+    a: 'El precio de Gourmety incluye: (1) la tasa oficial completa de la CBP (~37€), (2) revisión humana de la solicitud antes de enviarla, (3) tramitación ante el sistema oficial esta.cbp.dhs.gov, (4) notificación por email del resultado, y (5) soporte en español por WhatsApp y email durante el proceso.',
   },
 ]
 
@@ -127,7 +127,7 @@ export default function PreciosPage() {
       <PageHero
         breadcrumb={[{ label:'Inicio', href:'/' }, { label:'Precios' }]}
         title="Precios del ESTA USA 2026"
-        subtitle="Tasa CBP oficial incluida en todos los planes. Sin costes ocultos."
+        subtitle="Tasa CBP oficial incluida en el plan. Sin costes ocultos."
         pills={['Tasa CBP incluida', 'Sin costes ocultos', 'Pago seguro SSL']}
       />
 
@@ -140,7 +140,7 @@ export default function PreciosPage() {
             Elige tu plan
           </h2>
           <p className="text-[1.55rem] text-gray-700 leading-relaxed mb-8">
-            Todos los planes incluyen la <strong>tasa gubernamental completa de la CBP</strong> (~37€), revisión humana de la solicitud y tramitación ante el sistema oficial de EE.UU. La diferencia entre planes es el tiempo de gestión garantizado.
+            El plan Estándar incluye la <strong>tasa gubernamental completa de la CBP</strong> (~37€), revisión humana de la solicitud y tramitación ante el sistema oficial de EE.UU.
           </p>
           <div className="flex justify-center">
             {plans.filter(p => p.name === 'Estándar').map((plan) => (

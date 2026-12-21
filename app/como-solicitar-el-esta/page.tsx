@@ -50,8 +50,8 @@ const howToSchema = {
     {
       '@type': 'HowToStep',
       position: 2,
-      name: 'Elige tu plan y rellena el formulario',
-      text: 'Accede al formulario en estausa.es/solicitar-esta, elige el plan (Estándar, Express o Urgente) e introduce los datos del pasaporte exactamente como aparecen.',
+      name: 'Rellena el formulario',
+      text: 'Accede al formulario en estausa.es/solicitar-esta, e introduce los datos del pasaporte exactamente como aparecen.',
     },
     {
       '@type': 'HowToStep',
@@ -142,7 +142,7 @@ export default function ComoSolicitarEstaPage() {
               {
                 n: '1',
                 t: 'Accede al formulario de solicitud',
-                d: 'Visita estausa.es/solicitar-esta. Elige el número de viajeros (puedes tramitar varios en una misma solicitud) y selecciona el plan que se ajusta a tus plazos: Estándar (hasta 72h), Express (hasta 24h) o Urgente (hasta 3h).',
+                d: 'Visita estausa.es/solicitar-esta. Elige el número de viajeros (puedes tramitar varios en una misma solicitud). El plan es el Estándar, con respuesta en hasta 72h.',
               },
               {
                 n: '2',

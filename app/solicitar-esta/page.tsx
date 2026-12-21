@@ -16,9 +16,10 @@ const howToSchema = {
   step: [
     { '@type': 'HowToStep', position: 1, name: 'Datos personales', text: 'Introduce tu nombre, fecha de nacimiento y dirección tal como aparecen en el pasaporte.' },
     { '@type': 'HowToStep', position: 2, name: 'Datos del pasaporte', text: 'Introduce el número, fecha de expedición y caducidad de tu pasaporte.' },
-    { '@type': 'HowToStep', position: 3, name: 'Información del viaje', text: 'Indica la dirección de alojamiento en EE.UU. y datos del vuelo.' },
-    { '@type': 'HowToStep', position: 4, name: 'Preguntas de elegibilidad', text: 'Responde las preguntas de elegibilidad de la CBP.' },
-    { '@type': 'HowToStep', position: 5, name: 'Confirmación y pago', text: 'Elige el plan y realiza el pago. Recibirás el ESTA aprobado por email.' },
+    { '@type': 'HowToStep', position: 3, name: 'Más información', text: 'Indica otras nacionalidades, datos de tus padres y, si procede, tu empleo, tal como pide la CBP.' },
+    { '@type': 'HowToStep', position: 4, name: 'Información del viaje', text: 'Indica la dirección de alojamiento en EE.UU. y datos del vuelo.' },
+    { '@type': 'HowToStep', position: 5, name: 'Preguntas de elegibilidad', text: 'Responde las preguntas de elegibilidad de la CBP.' },
+    { '@type': 'HowToStep', position: 6, name: 'Confirmación y pago', text: 'Revisa el pedido y realiza el pago. Recibirás el ESTA aprobado por email.' },
   ],
 }
 
