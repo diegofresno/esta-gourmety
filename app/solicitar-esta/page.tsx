@@ -4,8 +4,8 @@ import EstaForm from './EstaForm'
 import JsonLd from '@/components/JsonLd'
 
 export const metadata: Metadata = {
-  title: 'Solicitar ESTA USA — Tramitación asistida en español',
-  description: 'Solicita tu ESTA para Estados Unidos online con revisión humana. Formulario en español. Aprobación en 72h, 24h o 3h. Desde 62€ con tasa CBP incluida.',
+  title: { absolute: 'Solicitar ESTA para EEUU online desde 62 € | Gourmety' },
+  description: 'Solicitud del ESTA para EEUU online y en español. Rellenas el formulario, nosotros lo revisamos y lo enviamos a la CBP. Desde 62 €, tasa incluida.',
   alternates: { canonical: 'https://estausa.es/solicitar-esta' },
 }
 
@@ -28,8 +28,8 @@ export default function SolicitarEstaPage() {
       <JsonLd data={howToSchema} />
       <PageHero
         breadcrumb={[{ label:'Inicio', href:'/' }, { label:'Solicitar ESTA' }]}
-        title="Solicita tu ESTA para Estados Unidos"
-        subtitle="Rellena tus datos, nosotros nos encargamos del resto. Revisión humana incluida."
+        title="Solicita tu ESTA para EEUU, en español y con revisión humana"
+        subtitle="Rellena tus datos y nosotros lo revisamos y lo enviamos a la CBP."
         pills={['Desde 62€', 'Revisión humana incluida', 'Respuesta hasta 72 h']}
       />
       <EstaForm />
