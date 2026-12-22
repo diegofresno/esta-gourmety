@@ -130,12 +130,12 @@ Fecha: 2026-07-05
 
 La única web oficial para tramitar el ESTA es: https://esta.cbp.dhs.gov (dominio .gov garantiza web gubernamental).
 
-Señales de que estás en la web oficial: URL exacta esta.cbp.dhs.gov, dominio .gov, formulario en inglés, precio total $40.62 USD.
+Señales de que estás en la web oficial: URL exacta esta.cbp.dhs.gov, dominio .gov, formulario disponible en español (las respuestas se piden en inglés), precio total $40.62 USD.
 
 Señales de alerta de webs fraudulentas: URL diferente, tarifas muy elevadas (>100€) sin explicar que son honorarios de gestión, no mencionan la alternativa gratuita, no tienen datos fiscales claros, el documento que emiten tiene logo de la empresa en lugar de la confirmación CBP.
 
 Diferencia entre web oficial y servicios privados legítimos:
-- Web oficial CBP: $40.62 USD solo, en inglés, sin revisión ni soporte en español.
+- Web oficial CBP: $40.62 USD solo, interfaz disponible en español y respuestas en inglés, sin revisión ni soporte en español.
 - Servicios privados legítimos: cobran adicional por formulario en español, revisión humana previa, soporte y seguimiento. El ESTA que tramitan es el mismo (lo emite la CBP). Deben informar de la alternativa gratuita.
 
 Si te han estafado: contactar con el banco (chargeback), verificar el ESTA en esta.cbp.dhs.gov con número de pasaporte, denunciar en incibe.es/ciudadanos/reportar.
@@ -282,6 +282,18 @@ Preguntas frecuentes:
 - ¿La tarjeta de residencia (TIE) sirve para pedir el ESTA? No.
 - ¿Con pasaporte español puedo viajar a Estados Unidos? Sí, con ESTA aprobado y pasaporte electrónico, hasta 90 días, salvo restricciones por viajes o doble nacionalidad.
 - ¿Puedo hacer la entrevista del visado en Barcelona? La Embajada indica que los visados solo se expiden en Madrid.
+
+---
+
+### ESTA USA en español: ¿está traducido el formulario oficial? (/blog/esta-usa-en-espanol)
+
+La web oficial del ESTA (https://esta.cbp.dhs.gov/?lang=es) se puede ver en español: portada, condiciones y nombres de los campos. Las respuestas se piden en inglés y la lista de países aparece en inglés. La CBP indica que la ñ se escribe n y la ü se escribe ue, y remite a las líneas con <<< del pasaporte para la grafía del nombre. La app oficial ESTA Mobile, publicada por U.S. Customs and Border Protection, incluye el español. Datos consultados el 22 de diciembre de 2026.
+
+Preguntas frecuentes:
+- ¿Puedo rellenar el ESTA en español? Se puede ver el formulario en español, pero se responde en inglés.
+- ¿Qué pongo si mi apellido lleva ñ? Una n.
+- ¿La web en español cuesta lo mismo? Sí, la tasa oficial es de 40,62 USD (10,62 si se deniega).
+- ¿La Embajada de EE.UU. tramita el ESTA? No.
 
 ---
 
