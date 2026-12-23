@@ -112,7 +112,7 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
               Tramitamos tu ESTA por ti
             </h2>
             <p style={{ fontSize: '1.6rem', lineHeight: 1.6, margin: '0 0 2.2rem', color: 'rgba(255,255,255,.92)' }}>
-              Somos una agencia de viajes especializada en EE.UU., con miles de viajeros a nuestras espaldas. Rellenas tus datos, lo revisa una persona, lo presentamos nosotros y te atendemos en español. Desde 62€ con la tasa de la CBP incluida.
+              Somos una agencia de viajes especializada en EE.UU., con más de 15.000 viajeros a nuestras espaldas. Rellenas tus datos, lo revisa una persona, lo presentamos nosotros y te atendemos en español. Desde 62€ con la tasa de la CBP incluida.
             </p>
             <Link href="/solicitar-esta" style={{
               display: 'inline-block', textAlign: 'center', background: '#c63622', color: '#fff',

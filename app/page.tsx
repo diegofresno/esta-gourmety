@@ -84,7 +84,7 @@ const whyFeatures = [
   },
   {
     title: 'Calificación de 4.9/5 en Google',
-    desc: 'Más de 1.200 viajeros españoles han viajado a EE.UU. con nosotros. La confianza está demostrada.',
+    desc: 'Más de 15.000 viajeros españoles han viajado a EE.UU. con nosotros. La confianza está demostrada.',
     iconBg: 'linear-gradient(145deg,rgba(234,179,8,.38) 0%,rgba(234,179,8,.18) 100%)',
     iconShadow: '0 4px 18px rgba(234,179,8,.22),inset 0 1px 0 rgba(255,255,255,.1)',
     iconColor: '#fde047',
