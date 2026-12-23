@@ -295,6 +295,17 @@ Preguntas frecuentes:
 - ¿La web en español cuesta lo mismo? Sí, la tasa oficial es de 40,62 USD (10,62 si se deniega).
 - ¿La Embajada de EE.UU. tramita el ESTA? No.
 
+### App del ESTA USA: qué es ESTA Mobile y cómo descargarla (/blog/esta-app-oficial-cbp)
+
+ESTA Mobile es la aplicación oficial del ESTA, publicada por U.S. Customs and Border Protection (CBP) para iPhone (App Store) y Android (Google Play). Es gratuita de descargar y no es obligatoria: la solicitud también se hace en la web oficial (https://esta.cbp.dhs.gov). Según sus fichas oficiales tiene dos funciones: crear una solicitud individual (con pago y envío) y buscar una solicitud existente para ver su estado. La ficha solo habla de solicitud individual, mientras que la web oficial describe también la solicitud para un grupo de dos o más personas. Para descargarla: escanear el código QR de la ventana "Download the ESTA App" de la web oficial o buscar "US ESTA" en la tienda, y comprobar que el desarrollador es US Customs and Border Protection. La web oficial indica que la solicitud cuesta 40,62 USD. Datos consultados el 23 de diciembre de 2026.
+
+Preguntas frecuentes:
+- ¿Hay una app oficial del ESTA? Sí, ESTA Mobile, de la CBP.
+- ¿Es gratis? La descarga sí; la autorización se paga en la solicitud (40,62 USD según la web oficial).
+- ¿Puedo consultar el estado desde la app? Sí, hay una función para buscar una solicitud existente.
+- ¿Puedo pedir el ESTA de toda la familia desde la app? La ficha solo habla de solicitud individual; la web oficial describe también solicitudes de grupo.
+- ¿Es obligatoria? No, la solicitud se puede hacer en la web oficial.
+
 ---
 
 ## Datos de contacto y empresa
