@@ -106,6 +106,24 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
             <MDXRemote source={post.content} options={{ mdxOptions: { remarkPlugins: [remarkGfm] } }} />
           </article>
 
+          {/* CTA del servicio al final de cada post. Visible tambien en movil, donde el aside se oculta. */}
+          <div style={{ marginTop: '4.8rem', background: 'linear-gradient(135deg,#07334d,#006b63)', borderRadius: '16px', padding: '3.2rem 2.8rem', color: '#fff' }}>
+            <h2 style={{ fontFamily: '"Martel Sans",Georgia,serif', fontSize: '2.6rem', fontWeight: 800, lineHeight: 1.25, margin: '0 0 1rem', color: '#fff' }}>
+              Tramitamos tu ESTA por ti
+            </h2>
+            <p style={{ fontSize: '1.6rem', lineHeight: 1.6, margin: '0 0 2.2rem', color: 'rgba(255,255,255,.92)' }}>
+              Somos una agencia de viajes especializada en EE.UU., con miles de viajeros a nuestras espaldas. Rellenas tus datos, lo revisa una persona, lo presentamos nosotros y te atendemos en español. Desde 62€ con la tasa de la CBP incluida.
+            </p>
+            <Link href="/solicitar-esta" style={{
+              display: 'inline-block', textAlign: 'center', background: '#c63622', color: '#fff',
+              fontFamily: '"Martel Sans",Georgia,serif', fontWeight: 700, fontSize: '1.6rem',
+              padding: '1.3rem 2.6rem', borderRadius: '10px', textDecoration: 'none',
+              boxShadow: '0 4px 12px rgba(198,54,34,.35)',
+            }}>
+              Tramitar mi ESTA →
+            </Link>
+          </div>
+
           {/* Back link */}
           <div style={{ marginTop: '4rem', paddingTop: '2.8rem', borderTop: '1px solid #e2e8f0' }}>
             <Link href="/blog" style={{ color: '#006b63', fontWeight: 700, fontSize: '1.5rem', textDecoration: 'none' }}>
