@@ -322,6 +322,19 @@ Preguntas frecuentes:
 
 ---
 
+### ¿Es seguro viajar a Estados Unidos ahora? Lo que dicen las fuentes oficiales (/blog/es-seguro-viajar-a-estados-unidos)
+
+A 25 de diciembre de 2026, el Ministerio de Asuntos Exteriores de España no señala restricciones específicas para viajar por EE.UU. (ficha actualizada el 24 de julio de 2026). Los puntos a revisar son la frontera, la sanidad, la seguridad en zonas concretas y las medidas por el brote de ébola.
+
+Datos clave: quien embarca en un vuelo internacional a EE.UU. declara no haber estado en la República Democrática del Congo en los 21 días previos. Un ciudadano español que haya estado en ese país, Uganda o Sudán del Sur en los 21 días previos no puede entrar (orden de los CDC del 10 de diciembre de 2026, por 30 días). El ESTA no garantiza la entrada. La CBP puede revisar dispositivos electrónicos (0,017% de los viajeros internacionales en el año fiscal 2026). Exteriores pide pasaporte con chip, recomienda seguro médico con repatriación y el permiso internacional de conducir.
+
+Preguntas frecuentes:
+- ¿Me pueden denegar la entrada con el ESTA aprobado? Sí, decide el agente de la CBP.
+- ¿Pueden mirar mi móvil en la aduana? Sí, aunque según la CBP ocurre en raras ocasiones.
+- ¿Puedo hacer escala sin ESTA? No, con pasaporte español hace falta ESTA o visado.
+
+---
+
 ## Datos de contacto y empresa
 
 Empresa: Gourmety Viajes S.L.
