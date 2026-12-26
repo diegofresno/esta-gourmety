@@ -131,7 +131,7 @@ export default function QueEsElEstaPage() {
           <ul className="space-y-3 mb-6">
             {[
               'Eres ciudadano de uno de los 41 países del Visa Waiver Program (entre ellos España, Alemania, Francia, Italia, Portugal, etc.)',
-              'Viajas a EE.UU. por vía aérea o marítima (si entras por tierra desde Canadá o México no necesitas ESTA, sino I-94)',
+              'Viajas a EE.UU. por vía aérea, marítima o terrestre (si entras por tierra desde Canadá o México también necesitas ESTA, y además el I-94 de la frontera)',
               'Tu viaje es por turismo, visita a familiares o amigos, negocios (sin percibir salario americano) o tránsito por EE.UU.',
               'La estancia prevista no supera los 90 días consecutivos',
               'No tienes antecedentes que te excluyan del VWP (visados denegados, viajes a países restringidos, condenas penales)',
