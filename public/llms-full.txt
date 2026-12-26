@@ -335,6 +335,21 @@ Preguntas frecuentes:
 
 ---
 
+### Formulario I-94: qué es y cómo consultarlo si viajas con ESTA (/blog/i94)
+
+El I-94 es el registro de entrada y salida que la CBP crea al admitir a un visitante en EE.UU. Marca la fecha límite de la estancia (Admit Until Date) y es la prueba oficial de entrada legal. No sustituye al ESTA: el ESTA autoriza a viajar y el I-94 registra cada estancia. Quien llega en avión o en barco con ESTA no rellena ni paga nada aparte: el I-94 se crea de forma electrónica y su coste va en el billete. Datos consultados el 26 de diciembre de 2026 en i94.cbp.dhs.gov y cbp.gov.
+
+Datos clave: por tierra desde Canadá o México también hace falta ESTA aprobado, y el I-94 cuesta 30 USD (6 de tasa terrestre más 24 de la ley One Big Beautiful Bill Act, desde el 30 de septiembre de 2025). Se puede adelantar online como I-94 provisional en los 7 días previos, con presentación en frontera en 7 días como máximo y sin devoluciones. El registro se consulta e imprime gratis en i94.cbp.dhs.gov (Get Most Recent I-94/I-95) o en la app CBP Link, con los datos del pasaporte de entrada, sin tildes ni ñ y fecha en formato MM/DD/AAAA. Historial de entradas y salidas de 10 años y comprobación de días restantes (View Compliance) para quien entró con ESTA. Con ESTA la estancia no se puede ampliar; pasarse de la fecha hace perder el derecho al ESTA, y de 181 a 364 días supone 3 años de prohibición de entrada y 365 o más, 10 años. Errores: oficina de inspección diferida en 30 días o formulario de help.cbp.gov.
+
+Preguntas frecuentes:
+- ¿Tengo que rellenar el I-94 si vuelo con ESTA? No, se crea solo al pasar el control.
+- ¿Cuánto cuesta? Nada aparte en avión o barco; 30 USD por tierra.
+- ¿Puedo ampliar los 90 días del ESTA? No.
+- ¿Necesito ESTA si entro en coche desde Canadá o México? Sí.
+- ¿El I-94 sirve para varios viajes? No, cada entrada en avión o barco genera uno nuevo.
+
+---
+
 ## Datos de contacto y empresa
 
 Empresa: Gourmety Viajes S.L.
