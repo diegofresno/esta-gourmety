@@ -350,6 +350,21 @@ Preguntas frecuentes:
 
 ---
 
+### Mobile Passport Control: qué es y si puedes usarlo con ESTA (/blog/mobile-passport-control)
+
+Mobile Passport Control (MPC) es una app gratuita de la CBP para agilizar el control de entrada en EE.UU.: el viajero envía desde el móvil los datos del pasaporte, una foto y la declaración de aduana, y pasa por una fila propia donde un agente termina la inspección. No sustituye al pasaporte ni al ESTA. Con pasaporte español se puede usar si se regresa a EE.UU. con un ESTA aprobado: la CBP la limita a ciudadanos y residentes permanentes de EE.UU., visitantes canadienses y viajeros del Programa de Exención de Visado que regresan con ESTA aprobado (ampliación del 17 de diciembre de 2023). Datos consultados el 27 de diciembre de 2026 en cbp.gov, help.cbp.gov y las fichas oficiales de la app.
+
+Datos clave: hasta 12 personas por envío desde un móvil; se puede enviar hasta 4 horas antes de aterrizar, desde el avión o en el aeropuerto, y el envío vale 4 horas. Disponible en 64 puntos según la CBP (38 aeropuertos de EE.UU., 15 de preautorización, 4 pasos terrestres, 4 puertos y 3 puntos de salida), entre ellos JFK, Newark, Miami, Fort Lauderdale, Orlando, Los Ángeles, San Francisco, Chicago, Boston, Washington Dulles, San Juan, y la preautorización de Dublín y Shannon. Si el vuelo se desvía a un aeropuerto sin MPC, no se puede usar. Global Entry cuesta 120 USD por cinco años, exige solicitud, antecedentes y entrevista, y España no está en la lista de países cuyos ciudadanos pueden pedirlo (página de requisitos modificada el 27 de octubre de 2026).
+
+Preguntas frecuentes:
+- ¿Puedo usar MPC en mi primer viaje con ESTA? No: la CBP la ofrece a quien regresa.
+- ¿Cuánto cuesta? Es gratis.
+- ¿Sustituye al ESTA? No.
+- ¿Puedo meter a toda la familia? Sí, hasta 12 personas, cada una con derecho a usarla.
+- ¿Los españoles pueden pedir Global Entry? No con pasaporte español.
+
+---
+
 ## Datos de contacto y empresa
 
 Empresa: Gourmety Viajes S.L.
