@@ -365,6 +365,21 @@ Preguntas frecuentes:
 
 ---
 
+### Preguntas del ESTA: las 9 preguntas de elegibilidad, una a una (/blog/preguntas-del-esta)
+
+El formulario del ESTA termina con nueve preguntas de elegibilidad de sí o no, iguales para todos los solicitantes y traducidas al español en la web oficial: 1) trastornos físicos o mentales con conducta peligrosa, consumo o adicción a drogas y una lista de enfermedades (cólera, difteria, tuberculosis infecciosa, peste, viruela, fiebre amarilla, fiebres hemorrágicas víricas y enfermedades respiratorias agudas graves); 2) arresto o condena por un delito con daños graves a la propiedad, a una persona o a una autoridad; 3) infracciones de leyes sobre drogas; 4) terrorismo, espionaje, sabotaje o genocidio; 5) fraude o mentira para obtener un visado o la entrada; 6) buscar empleo en EE.UU. o haber trabajado allí sin permiso; 7) visado denegado con el pasaporte actual o uno anterior, entrada rechazada o solicitud de admisión retirada; 8) haber superado el periodo de admisión; 9) haber estado en Cuba, Irán, Irak, Libia, Corea del Norte, Somalia, Sudán, Siria o Yemen desde el 1 de marzo de 2011. Datos consultados el 28 de diciembre de 2026 en esta.cbp.dhs.gov (vista del formulario, versión en español y preguntas frecuentes) y en cbp.gov (preguntas frecuentes sobre la ley de mejora del programa, modificada el 23 de noviembre de 2026).
+
+Datos clave: en la pregunta 9 se responde sí aunque se estuviera de paso dentro de las fronteras del país; Sudán del Sur no se declara; se indican todos los viajes con fechas y motivo. Según la CBP, no pueden usar el ESTA quienes hayan estado en esos ocho países desde el 1 de marzo de 2011 o en Cuba desde el 12 de enero de 2021, ni quienes tengan además la nacionalidad de Irán, Irak, Sudán, Siria, Corea del Norte o Cuba. Hay excepción para el servicio militar o las tareas oficiales de un país del programa (no para Cuba ni Corea del Norte) y dispensas caso por caso sin solicitud aparte. El texto de la pregunta incluye Cuba desde 2011, mientras que la CBP fecha la restricción de Cuba en 2021. Las redes sociales siguen siendo opcionales en el formulario (propuesta de hacerlas obligatorias publicada en el Federal Register en diciembre de 2025). Para corregir una respuesta de elegibilidad hay que contactar con el Centro de Información de la CBP; con el ESTA aprobado solo se pueden cambiar el correo y el domicilio en EE.UU.
+
+Preguntas frecuentes:
+- ¿Cuántas preguntas tiene el ESTA? Nueve de elegibilidad, además de los apartados de datos.
+- ¿Están en español? Sí, en la web oficial.
+- ¿Una escala en uno de esos países cuenta? Sí, si se estuvo dentro de sus fronteras.
+- ¿Un sí supone una denegación automática? La CBP no lo dice así; para la pregunta 9 hay excepciones y dispensas.
+- ¿Son obligatorias las redes sociales? No, a 28 de diciembre de 2026.
+
+---
+
 ## Datos de contacto y empresa
 
 Empresa: Gourmety Viajes S.L.
