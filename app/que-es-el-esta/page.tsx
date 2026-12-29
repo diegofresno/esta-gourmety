@@ -21,7 +21,7 @@ const faqs = [
   },
   {
     q: '¿Para qué sirve el ESTA?',
-    a: 'El ESTA autoriza la entrada a Estados Unidos por vía aérea o marítima para turismo, viajes de negocios, tránsito o visitas familiares. No permite trabajar, estudiar de forma reglada ni residir en EE.UU. También es válido para entrar a México y Canadá como paso previo a un viaje a EE.UU.',
+    a: 'El ESTA autoriza la entrada a Estados Unidos por vía aérea o marítima para turismo, viajes de negocios, tránsito o visitas familiares. No permite trabajar, estudiar de forma reglada ni residir en EE.UU. No sirve para entrar en Canadá ni en México, que tienen sus propios requisitos.',
   },
   {
     q: '¿Es lo mismo ESTA que VISA?',
@@ -161,7 +161,7 @@ export default function QueEsElEstaPage() {
               'Realizar viajes de negocios: reuniones, conferencias, ferias, negociaciones (sin cobrar salario americano)',
               'Hacer tránsito por EE.UU. hacia un tercer país',
               'Entrar múltiples veces durante los 2 años de validez del ESTA, siempre que cada estancia no supere 90 días',
-              'Viajar también a México, Canadá y el Caribe si el viaje tiene origen o destino en EE.UU.',
+              'Volver a EE.UU. tras un viaje corto a Canadá, México o una isla cercana, dentro de los 90 días de tu primera entrada',
             ].map((item, i) => (
               <li key={i} className="flex items-start gap-3 text-[1.55rem] text-gray-700">
                 <span className="text-[#006b63] font-black mt-0.5">✓</span>
