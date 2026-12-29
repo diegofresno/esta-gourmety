@@ -156,7 +156,7 @@ Aeropuertos de Nueva York: JFK (Queens, principal para vuelos desde España), Ne
 
 Proceso en el control CBP: cola de "Visa Waiver/ESTA" → escaneo de pasaporte y huellas → preguntas básicas (motivo del viaje, alojamiento, duración) → sello en pasaporte.
 
-Estancia: hasta 90 días por entrada. El agente CBP determina la duración al entrar. Si se va a Canadá y se vuelve, se inicia nuevo período de 90 días al re-entrar a EE.UU.
+Estancia: hasta 90 días por entrada. El agente CBP determina la duración al entrar. Tras un viaje corto a Canadá, por lo general se readmite al viajero por el resto de los 90 días iniciales (Departamento de Estado); el contador no vuelve a empezar. Para volar a Canadá hace falta además la eTA canadiense.
 
 ---
 
@@ -377,6 +377,21 @@ Preguntas frecuentes:
 - ¿Una escala en uno de esos países cuenta? Sí, si se estuvo dentro de sus fronteras.
 - ¿Un sí supone una denegación automática? La CBP no lo dice así; para la pregunta 9 hay excepciones y dispensas.
 - ¿Son obligatorias las redes sociales? No, a 28 de diciembre de 2026.
+
+---
+
+### ESTA para Canadá: qué es la eTA y cuándo necesitas los dos permisos (/blog/esta-canada)
+
+No existe un ESTA de Canadá. El ESTA es la autorización de EE.UU.; Canadá tiene la suya, la eTA (Autorización Electrónica de Viaje), que con pasaporte español se exige para llegar a Canadá en avión o hacer escala en un aeropuerto canadiense. No se pide al entrar en coche, autobús, tren o barco (cruceros incluidos) ni para volar dentro de Canadá. Para turismo de menos de 6 meses no hace falta visado de Canadá, según Exteriores. Si el viaje toca también EE.UU., aunque sea una escala o una excursión por tierra, hace falta además el ESTA. Datos consultados el 29 de diciembre de 2026 en canada.ca, exteriores.gob.es, cbp.gov, help.cbp.gov, i94.cbp.dhs.gov y travel.state.gov.
+
+Datos clave: eTA de 7 CAD no reembolsables, solo en canada.ca, una persona por solicitud, válida hasta 5 años o hasta que caduque el pasaporte, estancias normalmente de hasta 6 meses; la mayoría se aprueba en minutos y Exteriores recomienda no comprar el billete hasta tenerla. ESTA de 40,62 USD (10,62 de solicitud más 30 si se aprueba), válido 2 años, exigido en avión, barco y frontera terrestre (la CBP recomienda pedirlo al menos 72 horas antes de cruzar por tierra); por tierra el I-94 cuesta 30 USD. Una página del Gobierno de Canadá aún cita el precio antiguo del ESTA (14 dólares). Tras un viaje corto a Canadá, por lo general se vuelve a EE.UU. por el resto de los 90 días iniciales. La CBP hace el control de entrada de EE.UU. antes de embarcar en 10 aeropuertos canadienses (Calgary, Edmonton, Halifax, Montreal, Ottawa, Toronto, Toronto Billy Bishop, Vancouver, Victoria y Winnipeg). EE.UU. no acepta salvoconductos ni pasaportes provisionales, lo que afecta a quien pierde el pasaporte en Canadá y vuelve con escala en EE.UU.
+
+Preguntas frecuentes:
+- ¿Existe un ESTA para Canadá? No, el equivalente es la eTA.
+- ¿Puedo entrar en Canadá con el ESTA? No.
+- ¿Necesito eTA si entro en Canadá en coche desde EE.UU.? No, solo el pasaporte.
+- ¿Necesito ESTA para hacer escala en EE.UU. camino de Canadá? Sí.
+- ¿Ir a Canadá en mitad de un viaje por EE.UU. da 90 días nuevos? Por lo general, no.
 
 ---
 
