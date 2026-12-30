@@ -395,6 +395,21 @@ Preguntas frecuentes:
 
 ---
 
+### Viajar a Hawái desde España: ESTA, escalas y lo que te piden al llegar (/blog/viajar-a-hawaii-desde-espana)
+
+Hawái es un estado de EE.UU. y la CBP lo incluye en el término «Estados Unidos» del ESTA, así que con pasaporte español se viaja con pasaporte electrónico y ESTA aprobado, como a cualquier otro destino del país. Desde España se llega con escala: el panel de vuelos del aeropuerto de Honolulu no incluye ninguna ciudad europea, y Google Flights solo mostraba opciones con escala (mínimo de 21 h 32 min desde Madrid). Datos consultados el 30 de diciembre de 2026 en help.cbp.gov, cbp.gov, akamaiarrival.hawaii.gov, dab.hawaii.gov, airports.hawaii.gov, canada.ca, tsa.gov, honolulu.gov, weather.gov y exteriores.gob.es.
+
+Datos clave: el control de entrada a EE.UU. se pasa en el primer aeropuerto de EE.UU. (o antes de embarcar en Dublín, Shannon y diez aeropuertos canadienses con preautorización, Vancouver incluido), y allí se recoge y se vuelve a facturar el equipaje. Con escala en Canadá hace falta además la eTA (7 CAD), también para el tránsito. Quien llega a Hawái desde EE.UU. continental debe presentar la declaración agrícola de Plantas y Animales del Estado, aunque no lleve nada que declarar: en línea hasta 5 días antes del vuelo, una por hogar; los vuelos internacionales no están obligados. Piña, café verde, plantas de plátano, orquídeas, palmeras y cocoteros están restringidos. ESTA de 40,62 USD (10,62 más 30 si se aprueba), válido 2 años. En los vuelos entre islas la TSA acepta el pasaporte extranjero, no el DNI. Honolulu permite conducir hasta un año desde la entrada con carné extranjero y pasaporte, y recomienda el permiso internacional. Estaciones según el Servicio Meteorológico Nacional: verano de mayo a octubre, invierno de octubre a abril con las lluvias más fuertes; huracanes del Pacífico central del 1 de junio al 30 de noviembre. Consulado competente: San Francisco.
+
+Preguntas frecuentes:
+- ¿Necesito visado para ir a Hawái siendo español? No, con ESTA para turismo o negocios de hasta 90 días.
+- ¿Hay vuelos directos de España a Hawái? No.
+- ¿Dónde paso inmigración? En el primer aeropuerto de EE.UU. o en la preautorización de la escala.
+- ¿Hay que hacer la declaración agrícola sin nada que declarar? Sí, si llegas desde EE.UU. continental.
+- ¿Qué consulado español atiende Hawái? El Consulado General en San Francisco.
+
+---
+
 ## Datos de contacto y empresa
 
 Empresa: Gourmety Viajes S.L.
