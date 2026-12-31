@@ -410,6 +410,21 @@ Preguntas frecuentes:
 
 ---
 
+### Pasaporte biométrico: qué es y cómo saber si el tuyo lo es (/blog/pasaporte-biometrico-que-es)
+
+Un pasaporte biométrico, también llamado pasaporte electrónico o e-passport, lleva un chip con los datos personales del titular, su fotografía digital y, en el español, las huellas de los dos dedos índice. Se reconoce por el símbolo de la portada (un rectángulo con un círculo en el centro); en el pasaporte español está debajo de la palabra PASAPORTE y el chip va en la tapa posterior. Todos los pasaportes españoles ordinarios en vigor son biométricos: según Exteriores, en principio llevan chip los expedidos desde agosto de 2006, salvo los provisionales. Datos consultados el 31 de diciembre de 2026 en dnielectronico.es (Policía Nacional), fnmt.es, el BOE (Real Decreto 896/2003), exteriores.gob.es, cbp.gov y dhs.gov.
+
+Datos clave: la CBP exige pasaporte electrónico a todos los que viajan con el programa de exención de visado (ESTA) desde el 1 de abril de 2016; sin él hace falta un visado. Tiene que ser de uno de los 42 países del programa: un pasaporte biométrico de otro país no permite pedir el ESTA. Los pasaportes provisionales de los consulados españoles no llevan datos biométricos y no valen para viajar a EE.UU.; el salvoconducto solo sirve para volver a España. España está exenta de la regla de los seis meses de validez adicional (lista de la CBP del 18 de diciembre de 2025). Validez del pasaporte español: 2 años para menores de 5, 5 años entre los 5 y los 29, y 10 años desde los 30. Tasa de 30 euros, gratis para familias numerosas; se puede renovar en los últimos doce meses de vigencia. Un pasaporte nuevo obliga a pedir otro ESTA y a pagar de nuevo la tasa, así que conviene renovar antes el pasaporte.
+
+Preguntas frecuentes:
+- ¿Es lo mismo pasaporte biométrico que electrónico? Sí.
+- ¿Dónde está el chip en el pasaporte español? En la tapa posterior.
+- ¿Los niños también lo necesitan para ir a EE.UU. con ESTA? Sí, cada menor con su propio pasaporte.
+- ¿Sirve el DNI electrónico para viajar a EE.UU.? No.
+- ¿Con el pasaporte biométrico se pasa antes el control en EE.UU.? No por sí solo: según el DHS, la inspección es la misma.
+
+---
+
 ## Datos de contacto y empresa
 
 Empresa: Gourmety Viajes S.L.
