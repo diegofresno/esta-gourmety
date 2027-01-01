@@ -425,6 +425,21 @@ Preguntas frecuentes:
 
 ---
 
+### ¿Cuál es el número de pasaporte? Dónde está y cómo ponerlo en el ESTA (/blog/cual-es-el-numero-de-pasaporte)
+
+El número de pasaporte está arriba a la derecha en la página de la foto, bajo «Pasaporte Nº / Passport No». En el pasaporte español son nueve caracteres: tres letras y seis cifras, sin espacios (ZAB000221 en el ejemplar de muestra de la Policía Nacional). También ocupa los nueve primeros caracteres de la segunda línea del pie y puede ir perforado en las demás páginas. Coincide con el número de serie de la libreta (Real Decreto 896/2003), así que cambia con cada pasaporte nuevo, y no es el número del DNI. Datos consultados el 1 de enero de 2027 en dnielectronico.es, el BOE, la sede del Ministerio de Justicia, el perfil del Consulado General de España en Mánchester y esta.cbp.dhs.gov.
+
+Datos clave: los tres primeros caracteres son siempre letras y los seis últimos, cifras; si empieza por PAO, el tercero es la letra O, no un cero (Consulado en Mánchester, agosto de 2022). El formulario del ESTA admite nueve caracteres como máximo, pide copiar el número de la zona de lectura mecánica y avisa de la confusión entre 0 y O y entre 1 e I. En «número de identificación nacional» va el DNI, y el «número de identificación personal» se pide con pasaporte de Taiwán. Una vez enviada la solicitud, el número de pasaporte no se puede corregir: hay que presentar otra, con una tasa de 40,62 USD (10,62 más 30 si se aprueba). El número de pasaporte se puede consultar en Mi Carpeta Ciudadana desde marzo de 2024.
+
+Preguntas frecuentes:
+- ¿Cuántos dígitos tiene el número de pasaporte español? Nueve caracteres: tres letras y seis cifras.
+- ¿Es el mismo que el del DNI? No. El del DNI aparece en la casilla «Id. No.».
+- ¿Cambia al renovar el pasaporte? Sí, y obliga a pedir un ESTA nuevo.
+- ¿Qué pongo si un niño no tiene DNI? En identificación nacional, la CBP indica escribir UNKNOWN.
+- ¿Se pueden corregir las fechas del pasaporte en el ESTA? Solo mientras no se haya pagado.
+
+---
+
 ## Datos de contacto y empresa
 
 Empresa: Gourmety Viajes S.L.
