@@ -440,6 +440,23 @@ Preguntas frecuentes:
 
 ---
 
+### Cuánto dura el pasaporte español según tu edad (/blog/cuanto-dura-el-pasaporte-espanol)
+
+El pasaporte español dura 2 años si el titular no ha cumplido los 5, 5 años entre los 5 y los 29, y 10 años desde los 30. Cuenta la edad del día de expedición y el plazo es improrrogable. Se puede renovar en los últimos doce meses de vigencia, con el plazo completo que toque por edad. Los menores de 14 años residentes en España sin DNI tienen un límite añadido: su pasaporte vale como máximo hasta que cumplen los 14, y nunca más de cinco años. Datos consultados el 2 de enero de 2027 en interior.gob.es, dnielectronico.es (Policía Nacional), el BOE (Real Decreto 896/2003), exteriores.gob.es, administracion.gob.es y cbp.gov.
+
+Datos clave: el primer duplicado por pérdida o robo conserva la fecha de caducidad del perdido, y los siguientes pueden limitarse a seis meses; con las páginas agotadas, la libreta nueva mantiene la fecha de la anterior. Si al anterior le quedaba menos de un año, se emite con la validez normal. El pasaporte provisional de un consulado vale 12 meses como máximo y no sirve para entrar en EE.UU. Para EE.UU., España está exenta de la regla de los seis meses adicionales (boletín 5303-1225 de la CBP, 18 de diciembre de 2025): basta con que el pasaporte sea válido durante la estancia. El ESTA dura dos años o hasta que caduca el pasaporte, lo que ocurra antes, y un pasaporte nuevo obliga a pedir otro (40,62 USD). Tasa del pasaporte: 30 euros, gratis para familias numerosas.
+
+Preguntas frecuentes:
+- ¿Cuánto cuesta renovar el pasaporte español? 30 euros, la misma tasa que la primera expedición.
+- ¿Cuánto tardan en darlo? El Real Decreto 896/2003 fija un máximo de dos días hábiles, más la espera hasta la cita.
+- ¿Hay que entregar el pasaporte antiguo? Sí, si sigue en vigor.
+- ¿Cuánto dura el pasaporte de un bebé? Dos años desde que se expide.
+- ¿Dura más a partir de los 70 años, como el DNI? No, sigue en diez años.
+- ¿Se puede prorrogar? No, hay que pedir uno nuevo.
+- ¿Se puede ir a EE.UU. con tres meses de validez? Con pasaporte español, sí, si la vuelta es antes de la caducidad y se cumple el resto de requisitos.
+
+---
+
 ## Datos de contacto y empresa
 
 Empresa: Gourmety Viajes S.L.
